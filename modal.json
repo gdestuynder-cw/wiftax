@@ -1,12 +1,12 @@
 {
   "card": "modal",
-  "updated_at": "2026-11-23T20:59:36.032Z",
+  "updated_at": "2026-11-30T22:04:33.503Z",
   "urls": {
     "https://modal.com/docs/reference/modal.config": {
       "hash": "e900e5d24b92657a6e950672a4b98568bf1e012aed671db0c3cc667291fb87dd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:34.718Z",
+      "checked_at": "2026-11-30T21:56:33.522Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -14,31 +14,31 @@
       "hash": "c4246ef7b2472ac1298a2a3df082b15328a6784b71a0c868cd970642a2b4d5f5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:35.718Z",
+      "checked_at": "2026-11-30T21:56:34.523Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://modal.com/docs/guide/service-users": {
-      "hash": "6b60ec95e8b5e0e4eb2faefec90e78673073977c0358db91741f984647caa2c6",
+      "hash": "f8a57fdfb1e214f5c8b77b2aadb94aa679dfe87a059a12a116604e4cb8669f60",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:36.722Z",
+      "checked_at": "2026-11-30T21:56:35.522Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
     "https://modal.com/docs/guide/continuous-deployment": {
-      "hash": "6ad05cf2655a516e19ef7784e78e61d28623fe6090ac0edae00354316ebf83c2",
+      "hash": "01d314c4605f28337d1fd7c744e9e4a6fd492f9f35b30bc8dcbb1e6891bccd97",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:37.721Z",
+      "checked_at": "2026-11-30T21:56:36.523Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://modal.com/docs/guide/workspaces": {
-      "hash": "815e495de38bf826ba4861c156585e61a6e12cec45e05b26be088fe30269f2d5",
+      "hash": "32ac4c243bcce42309745fcc8b130a6742b1ed61865de3e0c28e14160d0f4c76",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:38.722Z",
+      "checked_at": "2026-11-30T21:56:37.523Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,23 +46,23 @@
       "hash": "92fc27449c490bd19af2c27119cb10c6fa36cd23b085b26874b4a34c9ed807c8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:39.723Z",
+      "checked_at": "2026-11-30T21:56:38.523Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://modal.com/docs/guide/oidc-integration": {
-      "hash": "069c1b6263bac981fcc30155c3aa93de9a2c764ad8546bb7c584633b29e1d0e7",
+      "hash": "10c3978b4a5cce712e6993bc639c3b95f455c2212fcedc6ca2e0c8f8b6c17603",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:40.723Z",
+      "checked_at": "2026-11-30T21:56:39.523Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://modal.com/docs/guide/cloud-bucket-mounts": {
-      "hash": "f955e7e864813420c43f86ab68944a8652739c53225ee87b55f4b9ed9bdca0dd",
+      "hash": "e4aea9f8cdee5661f39281d6f4e91662c892bc2311b6eff387909a294f095afa",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:41.723Z",
+      "checked_at": "2026-11-30T21:56:40.523Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -70,15 +70,15 @@
       "hash": "70255553c47e9e211040eb2a07e46cbfcda35cd17be305c8b2be0b13c87f4e21",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:42.724Z",
+      "checked_at": "2026-11-30T21:56:41.524Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://modal.com/docs/guide/private-registries": {
-      "hash": "2d2d932f9d9bc1ea5e1bb732bbc60ce7efd059867cc5de1dabaa5588624dac52",
+      "hash": "8fbd5a926104a7c20b86384fc5a50adba135e293ede3fcafd3382920c29031fe",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:43.724Z",
+      "checked_at": "2026-11-30T21:56:42.524Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -86,23 +86,23 @@
       "hash": "c1e016777253adc5e6b335ff7071d3643ba294d13afe8d64b8d131da2d2bc32f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:44.724Z",
+      "checked_at": "2026-11-30T21:56:43.524Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://modal.com/docs/guide/datadog-integration": {
-      "hash": "746e1c2d74cd819ee914c1e8743c3bf0ce6e44279d735cdaf12d27127d0b80ef",
+      "hash": "cff544f2fcfd0c4bf4565e9824fbf3d01abe99086662331ecd7fd986941ffd6d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:45.724Z",
+      "checked_at": "2026-11-30T21:56:44.524Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://modal.com/docs/guide/otel-integration": {
-      "hash": "4d7b6d228e6fda5168321661eca8c3e37fee21f3f1802f24d7887bb10c0ef3db",
+      "hash": "90dc6f1299de0876302e73b8e2cb9327c555919ea674c03f87c09b132aac0d01",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:46.725Z",
+      "checked_at": "2026-11-30T21:56:45.524Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -110,23 +110,23 @@
       "hash": "9fc0e38a81b6f4e8ad4b3f75bfd383935131b2c57ee51d35f0dda355381d7b64",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:47.726Z",
+      "checked_at": "2026-11-30T21:56:46.524Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://modal.com/docs/guide/audit-logs": {
-      "hash": "840c00da5f6850b960e6ca8e99f1a6319981d59bf754246f84693f17b695c323",
+      "hash": "0d5ad9e8bd6c3ad2faedf461c18b5c89f4362c969e81e4db583bef4435dc1db8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:57.247Z",
+      "checked_at": "2026-11-30T21:56:47.524Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://modal.com/docs/guide/rbac": {
-      "hash": "3db7f0fce0d33288333913ada8b11f46220da4152dfa8a5f9311fce9e1ac215f",
+      "hash": "571ba8716a388a74a6a3dffbd7ae816cdffbeba5db51b6857dce4053ffc16365",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:58.247Z",
+      "checked_at": "2026-11-30T21:56:54.555Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -134,7 +134,7 @@
       "hash": "24e3590dbd19565acb9e39761b8debbbb64b5e4c68843d0440544ac693140774",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:59.248Z",
+      "checked_at": "2026-11-30T21:56:55.555Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -142,7 +142,7 @@
       "hash": "3f4064423844d1fb2d26d80ac193e6e869f77ba2f719e4f0fd5b04f0435d649c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:00.249Z",
+      "checked_at": "2026-11-30T21:56:56.555Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -150,14 +150,14 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "50f896b6ac7fda3eeac7a1528f88ad8e4b1cf551533ed5b0cab2bb01979b5230",
+    "fingerprint": "c56148763075024623ce05fa42a74cba5f426d309bc3795c41483629b228abd3",
     "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "at": "2026-11-30T21:48:17.037Z"
   }
 }

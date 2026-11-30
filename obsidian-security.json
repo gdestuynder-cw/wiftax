@@ -1,20 +1,20 @@
 {
   "card": "obsidian-security",
-  "updated_at": "2026-11-23T20:59:37.819Z",
+  "updated_at": "2026-11-30T22:04:34.642Z",
   "urls": {
     "https://docs.datadoghq.com/integrations/obsidian-security/": {
       "hash": "7b1fe12fdf0bc6f417c424c8914324d5d79fdc7d60fe54c60355f5babb6461de",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:31.894Z",
+      "checked_at": "2026-11-30T21:57:29.162Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
     "https://docs.axonius.com/docs/obsidian-security": {
-      "hash": "b986cd554b0d5690a9f2233877170d6e30a24e0a2eb04b98bbd5f66b772e94c0",
+      "hash": "c7c7c586b1d9f31aaf4c0fc25ac608875c5576bf3377673e02e62a56cfb80ee3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:32.127Z",
+      "checked_at": "2026-11-30T21:57:29.263Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,7 +22,7 @@
       "hash": "3cdea609610e690a1b76cf7b756dd4a48c0793f3ce378842dd3f3a12e8cd3a32",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:32.702Z",
+      "checked_at": "2026-11-30T21:57:29.409Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "bbdbf382287a132af0fffbf618ba89493757e9dbec212d7fdec506079ffa5a70",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:33.702Z",
+      "checked_at": "2026-11-30T21:57:30.408Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,15 +38,15 @@
       "hash": "79d545da17818bf6f6f7f566ce084246618d08cdf71687a351a8142886af24c0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:34.723Z",
+      "checked_at": "2026-11-30T21:57:31.480Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://www.obsidiansecurity.com/obsidian-integrations-hub": {
-      "hash": "ae550c79999a1030c1167812bdb2b8509181f21281703ab2a97f65f4c1582719",
+      "hash": "1e058513d21052e00da1069053f925186d2648e2944a7c85f9de3d0ac7f3182d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:33.631Z",
+      "checked_at": "2026-11-30T21:57:30.427Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "2fac930ab49d8f56406c4a38e320793dabcc89734c9dbcf484d455c4435aaf6b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:34.637Z",
+      "checked_at": "2026-11-30T21:57:31.481Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

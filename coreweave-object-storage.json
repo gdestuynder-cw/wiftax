@@ -1,60 +1,60 @@
 {
   "card": "coreweave-object-storage",
-  "updated_at": "2026-11-23T20:59:29.755Z",
+  "updated_at": "2026-11-30T22:04:29.240Z",
   "urls": {
     "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/workload-identity-federation/configure-wif-for-object-storage": {
-      "hash": "c636d4e8a1449174b9910da4129a681edcf99ad0235225df7982f1a0221826fe",
+      "hash": "4dda358272df4e83f271f322de58f1116c16102a6e3fdf337ed5e6a8a1bbea74",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:24.574Z",
-      "quotes_found": 2,
+      "checked_at": "2026-11-30T21:51:24.018Z",
+      "quotes_found": 1,
       "quotes_total": 2
     },
     "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/about": {
-      "hash": "c2f8460325b07c222c7c6b707bdf86b29ea6fa74570988483219fe61a6acfdbb",
+      "hash": "a9a15922cae2ce7d3a127e08c52cc3d2b4eceecd775fa87763354cfc2aeb2520",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:25.575Z",
+      "checked_at": "2026-11-30T21:51:25.018Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
     "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/manage-access-keys/about": {
-      "hash": "d9dbef6d336ff71e139546b155ac13efb4ffdf919c970053120ada9d99ddd668",
+      "hash": "09fa62a8b65fdef50facdd9f2f3341bd8ead601a514f1e292ea49a67f6af190d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:26.576Z",
+      "checked_at": "2026-11-30T21:51:26.045Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/workload-identity-federation/saml-workload-federation": {
-      "hash": "0c102d4e410330d70769526cb489d9a5895471666766d881b24084eaeb9263dc",
+      "hash": "7df093857d982c15e62c178a902b89d649b2601bdb1f2c8e79205a487299f887",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:27.577Z",
+      "checked_at": "2026-11-30T21:51:27.046Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.coreweave.com/docs/changelog/release-notes/oidc-workload-identity-federation": {
-      "hash": "065c261af9365f592c656652e2f8394844ae8fe53e3c124521eacfb49230fdc8",
+      "hash": "45746f814f9f22c7bce732d580d9060bc8b1a3b61784184e426dd7a16db352fc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:15.568Z",
+      "checked_at": "2026-11-30T21:51:15.016Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/manage-access-keys/create-keys": {
-      "hash": "67aa367be3891258f9aa9dbe25bc507f465a979da7b54f0552ef8a6822520a2c",
+      "hash": "654198150f01c742a02d02bccfa4c2e962760700bc47d3f45e0895625f67aa8a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:28.576Z",
+      "checked_at": "2026-11-30T21:51:28.047Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.coreweave.com/llms.txt": {
-      "hash": "305bae6602e13937cb8473c8f62f487d7a3a856ee1582127cd4e22ac5161c7d9",
+      "hash": "547f2a916fb7539d547c3a96175ea6ecc325ecd058566727edc3cbbe328e86ee",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:29.577Z",
+      "checked_at": "2026-11-30T21:51:29.046Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
@@ -62,14 +62,15 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "38d34187df05d4f44d1fae67fefa03eb0e851be2aba1b916ee81c772124c0d7e",
-    "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "fingerprint": "87fc7db1dda4edf964c63bf58cb3e67e0a6223e51c918d732b41d89a8e45f2d1",
+    "outcome": "refresh",
+    "at": "2026-11-30T21:48:17.037Z",
+    "url": "https://github.com/wiftax/wiftax/pull/94"
   }
 }

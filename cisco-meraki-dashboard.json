@@ -1,12 +1,12 @@
 {
   "card": "cisco-meraki-dashboard",
-  "updated_at": "2026-11-23T20:59:29.660Z",
+  "updated_at": "2026-11-30T22:04:29.185Z",
   "urls": {
     "https://developer.cisco.com/meraki/api-v1/authorization/": {
       "hash": "9a03514c1549fa3e78b2773595c76ffa88ab7a653fbeb14ef07298685b291e09",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:50.262Z",
+      "checked_at": "2026-11-30T21:50:49.434Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -14,15 +14,15 @@
       "hash": "fced73461dcc6303904031e727356918c3e52fefd2de7f0ad76149cc260ed498",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:51.263Z",
+      "checked_at": "2026-11-30T21:50:50.433Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Operate_and_Maintain/How-Tos/Cisco_Meraki_Dashboard_API": {
-      "hash": "84352b61890d83fb73538ef3d48c8a23d22eb2a6297c3754ba0aaff5d15f436a",
+      "hash": "e692420f0c5b49bee295d1396002eb49aee4de9dec8e832b7e7f8e3985f66655",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:50.567Z",
+      "checked_at": "2026-11-30T21:50:49.996Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -30,7 +30,7 @@
       "hash": "e467a966f31668ab694b594dbf03f1b38b34f6d34d65a0212a86a5b187ae6568",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:51.619Z",
+      "checked_at": "2026-11-30T21:50:51.339Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -38,7 +38,7 @@
       "hash": "86cd11c562c666839929cfe004459b5c3ca955a0882d848e128a8e0d29894a33",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:52.263Z",
+      "checked_at": "2026-11-30T21:50:51.434Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "caba1c02958a5bd5f6ac0502137b5f19062113c252910aa8d1babe9784d3edaf",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:53.264Z",
+      "checked_at": "2026-11-30T21:50:52.436Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "6f959dd733853cb6ae40f49fc1dff2243ae1d25607ccd66b5b5649b094b424c1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:54.264Z",
+      "checked_at": "2026-11-30T21:50:53.435Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

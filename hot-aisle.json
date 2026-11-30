@@ -1,20 +1,20 @@
 {
   "card": "hot-aisle",
-  "updated_at": "2026-11-23T20:59:33.730Z",
+  "updated_at": "2026-11-30T22:04:31.935Z",
   "urls": {
     "https://admin.hotaisle.app/api/docs/swagger.json": {
-      "hash": "d681f59b1611ee9579480465e8c265379479ebaf6897b121221225e1af670b3c",
+      "hash": "4ef804d3a1779cb835659953f94e1033d360c296cb719298a435797487eeb51d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:50:25.285Z",
+      "checked_at": "2026-11-30T21:55:24.980Z",
       "quotes_found": 8,
       "quotes_total": 9
     },
     "https://github.com/hotaisle/hotaisle-cli": {
-      "hash": "87df1c424e0f8d222d210d4adaba4959081addfe826891158f69dbb68d348de4",
+      "hash": "6f487e57c905f38a88ecf08d643435624dbab74b4568d7d4c59f2596929dfb1f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:50:25.542Z",
+      "checked_at": "2026-11-30T21:55:25.108Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "fc2518bd46093787bb728b4b9923da633b79a03df467081063d2b6179222ed1c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:50:26.346Z",
+      "checked_at": "2026-11-30T21:55:25.772Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "3756c86c8120731411af5c256784d0277d3c0db7b06879dec074035bd2b46eef",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:50:26.416Z",
+      "checked_at": "2026-11-30T21:55:26.012Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,15 +38,15 @@
       "hash": "b59184d3772da6b04e97eeb7e17befb4c6144c1552fe43b3e6ad1bdc2bc41150",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:50:26.524Z",
+      "checked_at": "2026-11-30T21:55:26.230Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://hotaisle.xyz/policies/shared-responsibility-model": {
-      "hash": "fb85d09e738f8fb431dfa3d837496ea58b51d3074f9ddf31fc12e481a37c50e1",
+      "hash": "aac39391ba487a9dd6e3f2603be35e8f21218fc136f9bb41a232aeed6ec782ee",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:50:27.416Z",
+      "checked_at": "2026-11-30T21:55:27.012Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "f13114d1d0f8357f097bf42b34f2bcd2d162486317a81ff5f358e79bb3271aea",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:50:27.345Z",
+      "checked_at": "2026-11-30T21:55:26.772Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,14 +62,14 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "d15b24f432935078d83378c300fbfd89759400f59ff36ecf71cb6d45ac9c9f70",
+    "fingerprint": "887821dc0a7b83ed1dd19fcb8b7b2c51f26605381b83e21b76653491f1ef3358",
     "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "at": "2026-11-30T21:48:17.037Z"
   }
 }

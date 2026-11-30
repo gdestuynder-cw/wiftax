@@ -1,28 +1,28 @@
 {
   "card": "rapid7-insight-platform",
-  "updated_at": "2026-11-23T20:59:38.798Z",
+  "updated_at": "2026-11-30T22:04:35.256Z",
   "urls": {
     "https://docs.rapid7.com/insight/api-overview/": {
-      "hash": "5e83ed3d1ba3f7e298ab474f16dd306d7d0f089b2dacc15f97b2dbeec13ff59f",
+      "hash": "fb5ae97775600def4298b9a31bb181d094a44d373d862601a0e9f3817159c2c2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:30.334Z",
+      "checked_at": "2026-11-30T21:59:29.428Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.rapid7.com/insight/managing-platform-api-keys/": {
-      "hash": "e739aaee7b2d284c3894806a36d835b5a17e65e17a3676de81bc6564fdc4fe46",
+      "hash": "9f52fa383749ca7ef6f1a537e580997e820ccb569091ee9b268bb71f4361202f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:31.334Z",
+      "checked_at": "2026-11-30T21:59:30.438Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
     "https://docs.rapid7.com/insight/managing-multi-tenant-api-keys/": {
-      "hash": "2d24f4bd6a1313648557e27fc34fe236ca7881595892b1916ec7d2b5eda01f9a",
+      "hash": "72b2e43f81d9ce6a0931fef0e0583a496e68ec0761b78aea6034bdb5c75013c4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:32.334Z",
+      "checked_at": "2026-11-30T21:59:31.439Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "c8a2e1dd0a174234521cbb916275b809e383f33287950deca0c6775ea5df7104",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:31.276Z",
+      "checked_at": "2026-11-30T21:59:30.437Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -38,15 +38,15 @@
       "hash": "ee0af2c9ce4613d3db898d35d0e53c7e78b71b6bbc383dc8ac5c18241d67214d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:33.343Z",
-      "quotes_found": 1,
+      "checked_at": "2026-11-30T21:59:32.443Z",
+      "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.rapid7.com/insightcloudsec/github-actions-integration/": {
       "hash": "c1c1f28c1d55742b3dd8d0f1dbeb6d61f60c4b4018310a725468384f68a746d5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:34.343Z",
+      "checked_at": "2026-11-30T21:59:33.444Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "94a37e163845652ccd31c326239ad255b4c6945325042553698bd5a9fa7368a5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:35.343Z",
+      "checked_at": "2026-11-30T21:59:34.444Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -62,7 +62,7 @@
       "hash": "e80bee33cdd6e0248cce9d222a9d026bf1f2b4a722cb94f7049d92f741184a56",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:36.344Z",
+      "checked_at": "2026-11-30T21:59:35.445Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "487c6733a8e98f4be1a9c0ba9361c17498df2ebeaaa0a52ba8f3503378b32b3e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:37.344Z",
+      "checked_at": "2026-11-30T21:59:36.445Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,7 +78,7 @@
       "hash": "ec6a4294dba1c6e8b145f46bced973ffe2a325bd3e3896f3bba4bb546e668cd7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:38.345Z",
+      "checked_at": "2026-11-30T21:59:37.446Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -86,7 +86,7 @@
       "hash": "135371f26a1c517798b76ad8263e2f52a4660d1aaa12d634289e7412cb881431",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:39.346Z",
+      "checked_at": "2026-11-30T21:59:38.446Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -94,55 +94,55 @@
       "hash": "a3682e712b8965edd3d9229446a5de4468fd972c04dae08c89a16714268bf822",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:40.347Z",
-      "quotes_found": 0,
+      "checked_at": "2026-11-30T21:59:39.447Z",
+      "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.rapid7.com/insightidr/aws-cloudtrail-sqs/": {
-      "hash": "0db9e3c3121af20a33659c77894d751f79d696b8e26878876c8347e1e5231586",
+      "hash": "d99ea5d2f216cdfe49ba3ca07c87dd40f6f063284866a80b4070d1bd6c95021a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:41.348Z",
+      "checked_at": "2026-11-30T21:59:40.448Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.rapid7.com/insightidr/access-aws-resources-with-ec2-iam-roles/": {
-      "hash": "1f437565a791dacb843f556295a3ebca74729c3ed8f3d95081dc7fa0671e82c7",
+      "hash": "3972c7c432446cdcd3fe9ce8021180d4d6cd74967d9a8c634c915a9a91a0285f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:42.348Z",
+      "checked_at": "2026-11-30T21:59:41.449Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.rapid7.com/insightidr/microsoft-azure/": {
-      "hash": "382d8c54a3e3b12e855964cb106806501ee0cfbb50bb03e2659065e99274a9a7",
+      "hash": "9273b525ade79bb19b92a0b22d69cd125e45ef674fe93278d9ef837b744fa882",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:43.437Z",
+      "checked_at": "2026-11-30T21:59:42.449Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.rapid7.com/insightidr/microsoft-office-365/": {
-      "hash": "89ddae7570331e7067e3a86da4ccf1de04ad89dbba8ab2bc5d5f65f65b15b67f",
+      "hash": "ff1e2e65fbe255eb9d26ae5c5f937c41925a6850cdc22452e05ff7bd49aea6d8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:44.437Z",
+      "checked_at": "2026-11-30T21:59:43.449Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.rapid7.com/insightidr/google-cloud-platform/": {
-      "hash": "eb8683df3fb38d915564626ba5a3f9832c311728fec6a6cf8e6dd7b7e8ee461e",
+      "hash": "1ece9179c5561c330c15be9e7fab7a15ca927cda7ea89f8f9533045884a61766",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:45.437Z",
+      "checked_at": "2026-11-30T21:59:44.449Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.rapid7.com/insightidr/okta/": {
-      "hash": "d3e46a984ae08ae512c1baf1385889fbe9d84f725c705fbcf51b78dfc9d279b4",
+      "hash": "41d7f78e5ab8d61374c84105879c67dfb157bf8a0feabf560a6c5dd466d069b4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:46.437Z",
+      "checked_at": "2026-11-30T21:59:45.451Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -150,7 +150,7 @@
       "hash": "80ceaee064470f57edb86a5bb23d51e31b99c9a22d81df96f070b1e8cb13892c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:47.437Z",
+      "checked_at": "2026-11-30T21:59:46.452Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -158,15 +158,15 @@
       "hash": "27f8acf8d679e7c3af32a6b269ea03d3b9ba7a56527d0f3ae5f019f74428ad46",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:48.438Z",
+      "checked_at": "2026-11-30T21:59:47.452Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://discuss.rapid7.com/t/56971.json": {
-      "hash": "d128aa1ac09ffbc8b460226cb06acd1efcf4b6c4ab39ecce3f16cbda64967db5",
+      "hash": "e41ddb92314c7187a3c8a60e532b8ee1f2235e190f989cb775e13d92dfc44a36",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:41.946Z",
+      "checked_at": "2026-11-30T21:59:41.152Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -174,7 +174,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

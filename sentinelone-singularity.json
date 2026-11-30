@@ -1,12 +1,12 @@
 {
   "card": "sentinelone-singularity",
-  "updated_at": "2026-11-23T20:59:39.165Z",
+  "updated_at": "2026-11-30T22:04:35.494Z",
   "urls": {
     "https://raw.githubusercontent.com/Sentinel-One/ai-siem/main/plugins/s1-secops-skills/skills/mgmt-console-api/spec/swagger_2_1.json": {
       "hash": "cccd14a3df15e46b07f792d64d489bf6747fe7e29c47ce9baeeadcbf7e195856",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:55:16.934Z",
+      "checked_at": "2026-11-30T22:00:15.695Z",
       "quotes_found": 15,
       "quotes_total": 15
     },
@@ -14,7 +14,7 @@
       "hash": "efb346227c9032c8acf49af3f72a08defece1a10697614592c76621af7acb011",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:55:17.934Z",
+      "checked_at": "2026-11-30T22:00:16.695Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -22,7 +22,7 @@
       "hash": "59f59b6f4524dc30298cf754f39e392688820fa51f99f9a20ab731963122b083",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:55:18.934Z",
+      "checked_at": "2026-11-30T22:00:17.696Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -31,8 +31,8 @@
       "status": 429,
       "ok": false,
       "failure": "blocked",
-      "fail_streak": 4,
-      "checked_at": "2026-11-23T20:55:23.163Z",
+      "fail_streak": 5,
+      "checked_at": "2026-11-30T22:00:22.008Z",
       "quotes_found": 0,
       "quotes_total": 2
     },
@@ -41,8 +41,8 @@
       "status": 429,
       "ok": false,
       "failure": "blocked",
-      "fail_streak": 4,
-      "checked_at": "2026-11-23T20:55:24.232Z",
+      "fail_streak": 5,
+      "checked_at": "2026-11-30T22:00:23.008Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -50,7 +50,7 @@
       "hash": "cb71137ae7c3a5d8e07a0cc2c8289b2993396b5354e673d10a89f8f782dab2d8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:55:19.935Z",
+      "checked_at": "2026-11-30T22:00:18.697Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -58,7 +58,7 @@
       "hash": "989a4a54d0fc77a325692896bba4a27ee6360c7b199a075de30f18f53e7659c9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:55:20.936Z",
+      "checked_at": "2026-11-30T22:00:19.698Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -66,7 +66,7 @@
       "hash": "0cd12a20da53285606657fbba05a925fab4124c2b2b257c49e5abacc85c7c443",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:55:21.937Z",
+      "checked_at": "2026-11-30T22:00:20.699Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -74,7 +74,7 @@
       "hash": "3a4457ea48a05e735c205d88c2fffbffe60db7b79fc02a4b3f35d18b8d4d84c9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:55:22.938Z",
+      "checked_at": "2026-11-30T22:00:21.698Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -82,7 +82,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

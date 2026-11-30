@@ -1,20 +1,20 @@
 {
   "card": "voltage-park-kubernetes",
-  "updated_at": "2026-11-23T20:59:49.799Z",
+  "updated_at": "2026-11-30T22:04:42.478Z",
   "urls": {
     "https://support.voltagepark.com/article/add-on-managed-kubernetes": {
       "hash": "e049223b247d62b17a9f4cd40d078539ab5b980166b41ad7f00a4d267ef362ef",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:26.411Z",
+      "checked_at": "2026-11-30T22:03:26.586Z",
       "quotes_found": 9,
       "quotes_total": 9
     },
     "https://cloud-api.voltagepark.com/api/v1/openapi.json": {
-      "hash": "e13d0b913e9af700404cfd5cdf10f5591550541e6cf874c85e653926301df9ae",
+      "hash": "8012ccabe241949677987df8e1995f24ce893932a04f1bce4bbc95b8cc4ede0c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:26.993Z",
+      "checked_at": "2026-11-30T22:03:27.285Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,7 +22,7 @@
       "hash": "d997cbe7fc8df722269b7939af72331ec520f57a776610ae024e17b207792f43",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:27.260Z",
+      "checked_at": "2026-11-30T22:03:27.406Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "42e2e75c1c80afb4cad6883fdb6319ed0a7a3deec45ce29bada690d6213ffe1e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:27.555Z",
+      "checked_at": "2026-11-30T22:03:27.690Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "3bd4a568aab2e9fc42d5bc2951800c1f6bec997c12c821b2b32739d5cd0a777f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:28.555Z",
+      "checked_at": "2026-11-30T22:03:28.691Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

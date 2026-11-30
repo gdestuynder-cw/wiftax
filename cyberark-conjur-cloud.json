@@ -1,164 +1,164 @@
 {
   "card": "cyberark-conjur-cloud",
-  "updated_at": "2026-11-23T20:59:29.857Z",
+  "updated_at": "2026-11-30T22:04:29.300Z",
   "urls": {
     "https://docs.cyberark.com/conjur-cloud/latest/en/content/operations/services/cjr-authn-jwt-cloud.htm": {
-      "hash": "ebac57f3c91562714e24d8b7dd5ac42ac2ff9c6f0ecd9d3761402385d92768d4",
+      "hash": "e580c6cd82e04d93e4f6b528f26337e1dd473dbe078b2d17d0193aa92df51775",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:48.095Z",
+      "checked_at": "2026-11-30T21:51:48.060Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.cyberark.com/conjur-cloud/latest/en/content/operations/services/cjr-authn-jwt-appid.htm": {
-      "hash": "fa8ba08a439f04c82d1a4c91098f212da80d994804ac2ec63242452ccf043b0e",
+      "hash": "5c21307fc278514a854db9a6297813d84a81c14decafcbbab83369021f0b2bed",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:49.096Z",
+      "checked_at": "2026-11-30T21:51:49.060Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/conjur-cloud/latest/en/content/operations/services/cjr-authn-jwt-github-uc.htm": {
-      "hash": "0e2999aa251907a307fbecbad1cc226525b0657667fe78fe98a0d083dad38ca1",
+      "hash": "61962a4650bf17fbaa6a96d74b4f105d16223e77f034be98fc80973f5018020a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:50.095Z",
+      "checked_at": "2026-11-30T21:51:50.061Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/conjur-cloud/latest/en/content/operations/services/cjr-authn-jwt-uc.htm": {
-      "hash": "7e89f4f93f1c085ccc0b4d3003c167407095663d3b8aabb9d07b46f1fa7d4926",
+      "hash": "8dba1e712dab094c87e76840909610357e09d78b199a656e27ded6f58196ef8b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:51.095Z",
+      "checked_at": "2026-11-30T21:51:51.062Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/conjur-cloud/latest/en/content/operations/authn/authn-config.htm": {
-      "hash": "2b0dfd6223fc8b13be86d9d9458541f103861137fca78413a97532c89eeef0ba",
+      "hash": "cc6cc51870a2c2bc5fff39308c90609b0ca7097d33fcd2a918a09102a85c1285",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:52.096Z",
+      "checked_at": "2026-11-30T21:51:52.062Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/conjur-cloud/latest/en/content/conjurcloud/ccl-delegate-privileges-host-ex.htm": {
-      "hash": "0074a9731809c87463c6dd353105678e10a65e6fe1637172492fa9f058c82a6b",
+      "hash": "ce37238c43608b5c024416fe7f51cb9f021fa22c7de119687bcc104cffe9df29",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:53.096Z",
+      "checked_at": "2026-11-30T21:51:53.062Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/conjur-cloud/latest/en/content/operations/authn/authenticate-awsiam-overview.htm": {
-      "hash": "543e8f5085ae8453fcfb6430f530c5f1508de71d78452fe4cf8e97f641d6140d",
+      "hash": "f930e098563e909055608637eb5e8c5fe24642c7f6464d6c1a7e333daf6e081d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:54.097Z",
+      "checked_at": "2026-11-30T21:51:54.064Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/conjur-cloud/latest/en/content/operations/authn/authenticate-azure-overview.htm": {
-      "hash": "5108fffde81f9f7514c104e4c0b0eefa0dacdb11df86fd9bd9c0cbda530c4c34",
+      "hash": "4ec427c4ca5236eab5a24e240d9539247f606d07eaaaa347187fe85316e37bc7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:55.098Z",
+      "checked_at": "2026-11-30T21:51:55.065Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/conjur-cloud/latest/en/content/conjurcloud/ccl-authentication.htm": {
-      "hash": "be1bb857258a59b3a0dc0fb3ecd3ca9f9dbe110cbd21fed517510db9ac71a37a",
+      "hash": "35aac90d06c4415bf6d73475441f2b459d7da909ae606ae143b901aaf3be726f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:56.098Z",
+      "checked_at": "2026-11-30T21:51:56.066Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.cyberark.com/conjur-cloud/latest/en/content/integrations/terraform_provider.htm": {
-      "hash": "215625efa78779fd7a94fbc7c5b029dbb11ec94e742a3cebb308f7d3e123dde7",
+      "hash": "2b825946a41691653bf825cc8b54a64da8027f6e96adb57ebc8739cb4544aef4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:57.099Z",
+      "checked_at": "2026-11-30T21:51:57.067Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/conjur-cloud/latest/en/content/operations/dynamic-secrets-aws.htm": {
-      "hash": "1484ef57c1f465174b9f392a439204ca5ccf40faa03c54817882e8bf506432fe",
+      "hash": "013904e7fc83b2eee38dd08226ae98c15aa113a8459f58fa0b3e141f15f88edc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:58.099Z",
-      "quotes_found": 2,
+      "checked_at": "2026-11-30T21:51:58.067Z",
+      "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.cyberark.com/conjur-cloud/latest/en/content/operations/dynamic-secrets-gcp.htm": {
-      "hash": "4fcc6291292adc9f93cad2e8788b8abbab7a3ca006fb14b6f42b3880f122441d",
+      "hash": "d668151b4534c5cdbad006fffc96f13e1675fbc953ce156e5fc60aa007db19b5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:59.099Z",
-      "quotes_found": 0,
+      "checked_at": "2026-11-30T21:51:59.068Z",
+      "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/conjur-cloud/latest/en/content/developer/conjur_api_issuer-ephemerals.htm": {
-      "hash": "aa0605e0aaa187893e32c36c6fe98df18d1b472f30fb8f8f4317aca5f13cb294",
+      "hash": "93297ae017925b199afdd7621dbb5757b90f0087de124497691cc38ff3ab5dd2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:00.100Z",
+      "checked_at": "2026-11-30T21:52:00.069Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/conjur-cloud/latest/en/content/operations/conjur-cloud/venafi-cert-issuer.htm": {
-      "hash": "1c16fbc24597ba973748404a7928b4ca5df64b21735f551c45eef4927fdcaf31",
+      "hash": "585f4bf1baf648d7ea219f2071fdf75e8d2745b9757c9813a9b138ecf8a9bb2c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:01.099Z",
+      "checked_at": "2026-11-30T21:52:01.070Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/conjur-cloud/latest/en/content/operations/authn/authn-default.htm": {
-      "hash": "c372d16c6e3e442fd7de923d31d838b5a89f585e831c64ee4f37d86d06ea08c6",
+      "hash": "e84b0fa7b27ef359bd4ef98c4df81454aff7861a7901475c8d60ba1a23c55c1b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:02.100Z",
+      "checked_at": "2026-11-30T21:52:02.070Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.cyberark.com/conjur-cloud/latest/en/content/operations/policy/statement-ref-host.htm": {
-      "hash": "74d0a222674f952a989ba8623fab0a2c570a00f3c9db805ea852ae4898c85d2f",
+      "hash": "b6583c1d4f8e5955be9731e06af167cbba57f7bbaf405389bfd9ea8b2e70e910",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:03.101Z",
+      "checked_at": "2026-11-30T21:52:03.071Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.cyberark.com/conjur-cloud/latest/en/content/developer/conjur_api_rotate_other_api_key.htm": {
-      "hash": "1a5c8e6899b4eb6eb441fe8eae2e582e2b146ca0b218b66669065159827354d5",
+      "hash": "2559097c76034f1d4e5b426a8f7af512375083e69ed4796b68746264b7efcc10",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:04.102Z",
+      "checked_at": "2026-11-30T21:52:04.072Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/privilege-cloud-shared-services/latest/en/content/pasimp/plugin-conjur-cloud-keys.htm": {
-      "hash": "01b91b9989cf3df0a62ef336829355636e1956fda762a8d8338e352c0440b7fb",
+      "hash": "0ca003bf763598f1043fb109c03562c5d911c0b762a4563ade50a2926440dbc6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:05.103Z",
+      "checked_at": "2026-11-30T21:52:05.072Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/conjur-cloud/latest/en/content/developer/conjur_api_show_role.htm": {
-      "hash": "f00c7e193330faf4462f0cc1e9222b2f722b8174441a92471eafcd5f20374e4d",
+      "hash": "8985d6f2bc72bae708029f0528b71e6105d55a6cb28015ee3eae1d31b23a6a4c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:06.104Z",
+      "checked_at": "2026-11-30T21:52:06.073Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/conjur-cloud/latest/en/content/conjurcloud/ccl-audit-lp.htm": {
-      "hash": "6a63d43803c749dc0763253613891ba0e302ec165589bbf4090336cc0d2eb904",
+      "hash": "8ffbdfa44f2d34e0fb75aeb8be96f7f7c2824d41b96823cbda309e0106db7003",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:07.104Z",
+      "checked_at": "2026-11-30T21:52:07.073Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -166,7 +166,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

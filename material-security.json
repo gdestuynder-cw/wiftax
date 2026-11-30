@@ -1,28 +1,28 @@
 {
   "card": "material-security",
-  "updated_at": "2026-11-23T20:59:36.015Z",
+  "updated_at": "2026-11-30T22:04:33.492Z",
   "urls": {
     "https://docs.material.security/reference/api-v1/authentication": {
-      "hash": "7129ce42f06b38cd27ee2cafcb4a7b9098b33c12bded65f667497d655c89af19",
+      "hash": "6adac589b7db73dfb3103381593ccb06c6899b3edd60a1356d35a536f1878902",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:27.185Z",
+      "checked_at": "2026-11-30T21:56:26.994Z",
       "quotes_found": 8,
       "quotes_total": 8
     },
     "https://docs.material.security/reference/material-mcp-server": {
-      "hash": "4b1abdadd09fcc2e8ca2d96c97feeef8bf74f772c6beb60e2470b4cddf5e0ca1",
+      "hash": "ea4036af454f951dc4e72008d88617910314c254e82c95fcf844f19993e4f5bc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:28.185Z",
+      "checked_at": "2026-11-30T21:56:27.995Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.material.security/working-with-issues/explorer/file-search": {
-      "hash": "626240c9a1eea5060f818a14b1b23cf12502cb03e50303cb7ec9b644ebd545c4",
+      "hash": "d2dbb3069f61f65064a2b870ba7783158377757498e5686325e3a335ed7bbef2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:29.185Z",
+      "checked_at": "2026-11-30T21:56:28.995Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,15 +30,15 @@
       "hash": "3a64a063116ba3866c9d8626a934fe97a1052c6a512f3d4ab290a3c5b5f8896b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:30.185Z",
+      "checked_at": "2026-11-30T21:56:29.996Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.material.security/getting-started/deployment-guides/your-first-30-days/1-connect-and-sync": {
-      "hash": "e3048c2e059e0da5ea04442428f7d66154ec3ef53a73e910fc19233526f8d33b",
+      "hash": "37d91d49072dbb2f52209002f9d33dbf5783df9e5c1cc9f7aa22fdabe59f872d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:31.185Z",
+      "checked_at": "2026-11-30T21:56:30.997Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,31 +46,31 @@
       "hash": "7cef9016a0f9c3936334bb24dc5222b4b0c7bd3d5a9f315259909757ee766b98",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:32.185Z",
-      "quotes_found": 0,
+      "checked_at": "2026-11-30T21:56:31.997Z",
+      "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.material.security/integrations/integration-fundamentals/identity-integrations/okta-ssf": {
-      "hash": "150f20e1a855f83ce36286448590d59e8fdd7f84eab5ab251ce85c2ef35b6d76",
+      "hash": "a4ba32cb9db51e91d42542554686d49a7bdf0d1be35a7ddd6751701aa279254b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:33.186Z",
-      "quotes_found": 0,
+      "checked_at": "2026-11-30T21:56:32.997Z",
+      "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.material.security/integrations/integration-fundamentals/messaging-and-ticketing-integrations": {
       "hash": "cc18ff4e848cb1505b6f2827bc35aa78ca08f3255151dace141b7c3b2472058d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:34.186Z",
+      "checked_at": "2026-11-30T21:56:33.997Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.material.security/integrations/integration-fundamentals/siem-integrations/crowdstrike-ng-siem": {
-      "hash": "9dfcc395e4e3b6f3f3b30613835a6fd10cb6adfef633958f329b1ced127063cb",
+      "hash": "72933a641969cb485ed860f04431d1abb7276fda677c822e170606e0524952d3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:35.186Z",
+      "checked_at": "2026-11-30T21:56:34.998Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,23 +78,23 @@
       "hash": "c6f5c979d813ed1e4452c3d5e55cb763c84e30917d3456c87ce5944c60477842",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:30.515Z",
+      "checked_at": "2026-11-30T21:56:30.279Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.material.security/reference/api-v1": {
-      "hash": "5184741cc33a4c2aa7481a85180ea478f352e7cb012ceba68a19a5a3f1c650d6",
+      "hash": "0b1751b0468610b4a49ac376fa263e930464b0f73f1064fda41ec6ccd8739a1e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:36.187Z",
+      "checked_at": "2026-11-30T21:56:35.998Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.material.security/administration/admin-roles/permissions-matrices": {
-      "hash": "afa890f174f6f4cbefc3e661bde0ccb89478c3aaca976775eb3660077e523029",
+      "hash": "43e54d8f714b44aa20a9c6fdafa1eef92430249f8d5de9d9627a1a526733b282",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:37.187Z",
+      "checked_at": "2026-11-30T21:56:36.998Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -102,7 +102,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

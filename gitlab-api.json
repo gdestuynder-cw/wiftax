@@ -1,28 +1,28 @@
 {
   "card": "gitlab-api",
-  "updated_at": "2026-11-23T20:59:33.622Z",
+  "updated_at": "2026-11-30T22:04:31.870Z",
   "urls": {
     "https://docs.gitlab.com/api/rest/authentication/": {
       "hash": "30c9134ed5e518ff6ae3aadf40e3cf1d5346bd0abe64f316587c639aa62e4742",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:50:00.709Z",
+      "checked_at": "2026-11-30T21:55:00.183Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.gitlab.com/user/profile/service_accounts/": {
-      "hash": "ca72a81682360362178ebaeffa6fbf464e3cdb41b6e6cbd68ad6f21ae8a0a319",
+      "hash": "0e2758a51495f7015f7e38b80a636f07f1dfdce096cadeb37ccb6fc2d308a9ab",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:50:01.709Z",
+      "checked_at": "2026-11-30T21:55:01.183Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.gitlab.com/api/oauth2/": {
-      "hash": "0ea34f7aa5b03bb423ca5ef046848540711b00ee83b0cdf16ba9081ab97b1d95",
+      "hash": "a25fc2dff1e4087e7c1389810d69ce1fcc5ca6391d2ab56df086c77914cc1076",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:50:02.710Z",
+      "checked_at": "2026-11-30T21:55:02.183Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "6cc24f0455b249e9c11e5d7070e154bc6c2758df6060cfe7b8ea4109f95a71a4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:50:03.710Z",
+      "checked_at": "2026-11-30T21:55:03.183Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,15 +38,15 @@
       "hash": "bd53407147eb61cb8b2e38a1726736c56b8245bb2610a526dd5e9f5fe953bba9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:50:04.711Z",
+      "checked_at": "2026-11-30T21:55:04.183Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.gitlab.com/user/compliance/audit_event_streaming/": {
-      "hash": "5a17534aa30899122d99d0244711ea9c09fd44aebe036acd4af493cb578d98fa",
+      "hash": "a971fc161d42bf5b965cabfa40231b417a2e4af90d09ee8a28a9ba10b6b2ee80",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:50:05.711Z",
+      "checked_at": "2026-11-30T21:55:05.185Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -54,7 +54,7 @@
       "hash": "c935326f38b3e392aebb72bdf21c5e6312c7ede97e7dc0c7e8b44e0cf09cca3a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:50:06.710Z",
+      "checked_at": "2026-11-30T21:55:06.186Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -62,7 +62,7 @@
       "hash": "4fac0497216a1e67c9798ec4585dc2c979bac50ca305fef8c5625bae1c13121b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:50:07.711Z",
+      "checked_at": "2026-11-30T21:55:07.186Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -70,7 +70,7 @@
       "hash": "e15b96d316b1fb4de18a604cad65921300bbb3251534be1d31424f1d0fdc0496",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:50:08.712Z",
+      "checked_at": "2026-11-30T21:55:08.186Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,7 +78,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

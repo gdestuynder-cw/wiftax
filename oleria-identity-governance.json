@@ -1,36 +1,36 @@
 {
   "card": "oleria-identity-governance",
-  "updated_at": "2026-11-23T20:59:38.340Z",
+  "updated_at": "2026-11-30T22:04:34.978Z",
   "urls": {
     "https://docs.oleria.com/developer-docs/api-reference/generate-token": {
       "hash": "2739351a1a61fb8518bfb3190ebc33535557a015ea8ad302ea5e2177692c6b9f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:38.204Z",
-      "quotes_found": 6,
+      "checked_at": "2026-11-30T21:57:35.118Z",
+      "quotes_found": 7,
       "quotes_total": 7
     },
     "https://docs.oleria.com/developer-docs/api-reference/overview": {
       "hash": "4b3e51e17087c09a521a784de6f7552f10b091f3f4d9fa3092ad118dcae05bc6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:39.204Z",
+      "checked_at": "2026-11-30T21:57:36.118Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.oleria.com/integrations/aws-iam-and-s3": {
-      "hash": "f0b6b9cd890e304922761cb73e0740490524dd1c4f41e1d65ce52e7ec03865d8",
+      "hash": "8733b22987cdd1b1694089815122a1782fbdbf2c70d9cf9315ae0c0253cc7ef7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:40.204Z",
+      "checked_at": "2026-11-30T21:57:37.118Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.oleria.com/integrations/microsoft-entra-id": {
-      "hash": "aa3f8d3c7c7a1186f0b843b2db7155e4fa17520a39fba8dffbf958e3b398bb9d",
+      "hash": "6eaa9d5dbee78bc7ec6400c43d1e7933fc319ac354c749c4bcf538255986a08e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:41.205Z",
+      "checked_at": "2026-11-30T21:57:38.118Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "558f57a657df544d87d5d418139a4231f47f15489e6b480caa0dea23dd5a8d26",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:42.206Z",
+      "checked_at": "2026-11-30T21:57:39.119Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,15 +46,15 @@
       "hash": "cc7a27e65b8a582de8ff6b52b34da034f16810d48589237cb0c6ce7a38254138",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:43.207Z",
+      "checked_at": "2026-11-30T21:57:40.119Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.oleria.com/integrations/salesforce": {
-      "hash": "65c9c01dc0dcb34b89d16ae20f6cf24db75e1237e1fb3bb04628869aadb548e6",
+      "hash": "e261d484da52de68ce2332d3424edacbab91c263910b7e7c1fff4635de7c070d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:44.208Z",
+      "checked_at": "2026-11-30T21:57:41.120Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "0a9db6fc27d42b53b832df84e23344f162943467912165c1129f7aea65d7bbde",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:45.209Z",
+      "checked_at": "2026-11-30T21:57:42.120Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "2c435340c083db85295ca9f9c1951c886700f9bd1a8dbfea8b8bedd1e3923654",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:46.210Z",
+      "checked_at": "2026-11-30T21:57:43.120Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -78,7 +78,7 @@
       "hash": "d63c7293fca4cc4443fd3e6a68ec7b323b8a581bebf9c36dbe3e34fae030d07b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:47.211Z",
+      "checked_at": "2026-11-30T21:57:44.120Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -86,7 +86,7 @@
       "hash": "93e013f40ba9dd9b0037891e9a23d6226dc0c6d0eae583c23493f75f4d5a46fd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:48.211Z",
+      "checked_at": "2026-11-30T21:57:45.120Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -94,7 +94,7 @@
       "hash": "5a82a78cfbb268d312b43ddd7e810084ad0e469f649e18b5b10116e52cfc89d3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:49.211Z",
+      "checked_at": "2026-11-30T21:57:46.121Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -102,7 +102,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

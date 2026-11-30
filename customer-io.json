@@ -1,12 +1,12 @@
 {
   "card": "customer-io",
-  "updated_at": "2026-11-23T20:59:29.840Z",
+  "updated_at": "2026-11-30T22:04:29.291Z",
   "urls": {
     "https://docs.customer.io/accounts-and-workspaces/managing-credentials.md": {
-      "hash": "3a2e7139b28aef82cc184a5375ced1c0f4893c7196832d4571919862bfd39839",
+      "hash": "6e8de21756a3061fc107faf9efa5a9ba46ab21eb54d74230d599e79247f11ee2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:44.939Z",
+      "checked_at": "2026-11-30T21:51:44.843Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
@@ -14,7 +14,7 @@
       "hash": "c81c62cb96acfb5ee06188a3cdb603dafbac3419d901629eb767c3011678281c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:45.940Z",
+      "checked_at": "2026-11-30T21:51:45.842Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,31 +22,31 @@
       "hash": "dccde73907ad1d4d4416549217ea269285b858704f805eb28f6b5b63d2813055",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:46.940Z",
+      "checked_at": "2026-11-30T21:51:46.842Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
     "https://docs.customer.io/integrations/data-out/connections/amazon-s3-data-out.md": {
-      "hash": "be41f8dcabcfe24fe1dc3f0cfedb9070e121b15465052b7d72d4cb7fcc4bacd2",
+      "hash": "768a475f28325e61fdf8240924ef74d6fef00c85afc2b1bd84a81f4880f04d68",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:47.941Z",
+      "checked_at": "2026-11-30T21:51:47.842Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.customer.io/integrations/data-out/connections/gcs-data-out.md": {
-      "hash": "1eeffe8d038f285054e3236cf83f7fb9f3bcf143c63a6a4623802946d3327dba",
+      "hash": "5bad5e35605be1bc49caaa5e7787423720d9c71ed8ebc7878d1654c226caac14",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:48.941Z",
+      "checked_at": "2026-11-30T21:51:48.842Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.customer.io/integrations/data-out/connections/ms-azure-data-out.md": {
-      "hash": "35aca725646da87485e9ccbdc80995fa0514b78dce0a7d2b8c0579cb0126b812",
+      "hash": "4740bb0718c6d549b07d86c9e0f2811b839089cc3578b85cdbddc6b5e840f1fd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:49.941Z",
+      "checked_at": "2026-11-30T21:51:49.843Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "a4de8bd1ffcfd6e5edb258a6a7e33ea6ee787f9ce39ed95fdf854467255c0fb0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:50.941Z",
+      "checked_at": "2026-11-30T21:51:50.843Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -62,7 +62,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

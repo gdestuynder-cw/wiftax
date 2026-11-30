@@ -1,60 +1,60 @@
 {
   "card": "nightfall-dlp",
-  "updated_at": "2026-11-23T20:59:37.699Z",
+  "updated_at": "2026-11-30T22:04:34.569Z",
   "urls": {
     "https://help.nightfall.ai/developer-api/introduction/authentication_security": {
-      "hash": "7e550cedbb7acc510ba3c8e7a8c500aa0020ee813c14677f8f3258c75a2f9a5e",
+      "hash": "6ef299c2f5ad1ca86d77e399ab61bdea4a37f3fa6c3855a5ba55dc6718c2c970",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:16.606Z",
+      "checked_at": "2026-11-30T21:57:13.847Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://help.nightfall.ai/developer-api/key-concepts/setup/api_key": {
-      "hash": "c4b6901294698bc728dddaa6fe4ed570b2b0ea56e1eb5f47d9a6141406f904cd",
+      "hash": "3e72e1772e74d8ebaf00c59ea5453d76334b7badb91e9a5e0f8caad68fff8c18",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:17.605Z",
+      "checked_at": "2026-11-30T21:57:14.847Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://help.nightfall.ai/data-exfiltration-prevention/exfiltration_endpoint/install-nightfall-ai-agent-for-windows-os/nightfall-windows-agent-deployment-msi": {
-      "hash": "042b143a156a533e734c1a521d80b6340024623fe47439db86913f5353ee404d",
+      "hash": "3b15acaa9e16fa7088f006d475411eb0c4109bea727c07b350a5b98037337336",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:18.606Z",
+      "checked_at": "2026-11-30T21:57:15.848Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.nightfall.ai/data-exfiltration-prevention/exfiltration_endpoint/policies/advanced_settings/automated_action/session-replay-and-bring-your-own-bucket": {
-      "hash": "f6ee6ab7b22a68c5ba5f1ae8a721ccd95bc9e8e5cfe66f7d341858eb0fafaa43",
+      "hash": "aa13db19e3e5a73049ad47e13c2cf8febbe258708c0861334f0767591f3bbd37",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:19.605Z",
+      "checked_at": "2026-11-30T21:57:16.849Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://help.nightfall.ai/nightfall_integrations/saas-apps-authorization-authentication-and-best-practices": {
-      "hash": "163a86919552536a27098937fafb1765dea8f0ebd6b0bc3840dfcbe6540139bb",
+      "hash": "285ef0393e7f6387d71d34fff1fa9fa1554dacf93ee2975d00a068edc8d73f15",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:20.606Z",
+      "checked_at": "2026-11-30T21:57:17.848Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://help.nightfall.ai/nightfall_settings/directory_sync/okta": {
-      "hash": "845158c3626b7a99f6490d3f2542a5f79e223f4862b298660622678c860b6d44",
+      "hash": "b13042270e0e2bf6de3fa1c65a819e042db52fd627290919d850c594cd884605",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:21.606Z",
+      "checked_at": "2026-11-30T21:57:18.848Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.nightfall.ai/nightfall-for-anthropic-claude/install-nightfall-for-claude-enterprise": {
-      "hash": "0b63f324baee6d62b29da4302d8d7f8e0880d6468a7abe3cee0a1ee5a221958e",
+      "hash": "316fd64370523a8ec306a35880d1f3537730c2cd26da613f375375857640e0f9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:22.606Z",
+      "checked_at": "2026-11-30T21:57:19.849Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

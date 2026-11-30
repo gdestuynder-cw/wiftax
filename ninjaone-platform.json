@@ -1,12 +1,12 @@
 {
   "card": "ninjaone-platform",
-  "updated_at": "2026-11-23T20:59:37.707Z",
+  "updated_at": "2026-11-30T22:04:34.574Z",
   "urls": {
     "https://app.ninjarmm.com/apidocs-beta/articles/authorization/flows/client-credentials-flow.md": {
       "hash": "126132fee2466ae78935d4e2fd70c5e9f6587fbe0f354ec652a9f27710655f8c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:18.911Z",
+      "checked_at": "2026-11-30T21:57:15.933Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -14,47 +14,47 @@
       "hash": "c8b84a97254acefd3d7d39b29a4a2969f58ecc2b458d3370c814c6f38a491213",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:19.911Z",
+      "checked_at": "2026-11-30T21:57:16.934Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://www.ninjaone.com/docs/application-programming-interface-api/oauth-token-configuration/": {
-      "hash": "838deea93369c51b4fee2fb9226274df389f26fc5fe9ffa2d41ec3c901b09711",
+      "hash": "5effcdd9f0683c19ce7e3556a8523c8e5c9e17991f1309801cc5e0718d4c8c26",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:19.239Z",
+      "checked_at": "2026-11-30T21:57:16.300Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://www.ninjaone.com/docs/application-programming-interface-api/public-api-2-0-authorization/": {
-      "hash": "8160832a90cf28386f69d9b57ebdf4d0ce2e3da7d5acd1251898f4f40b01639a",
+      "hash": "d0ad97addc6e1b025a67e9551c39572be4c5d51ec8c6667ee56a51bd873b012b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:20.239Z",
+      "checked_at": "2026-11-30T21:57:17.300Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.ninjaone.com/docs/endpoint-management/ticketing/microsoft-365-integration/": {
-      "hash": "4fa1ffda26c775d5ed48d70d72669308cb99447a32fc9f6755c257a542cabd02",
+      "hash": "1d4f0bacf19297ef0e656fbb4e1ea6f121e6bcbaa7f0b65709295fdfa928ce07",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:21.239Z",
+      "checked_at": "2026-11-30T21:57:18.301Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.ninjaone.com/docs/integrations/how-to-connect-crowdstrike/": {
-      "hash": "3adaba23816664b0594369e950cc4a33766decbd849d3f1a33be4a8b4d9d3378",
+      "hash": "7a482a799fdd53940623f27cae3c085f957af9b04797d0528f7372d238fbe123",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:22.338Z",
+      "checked_at": "2026-11-30T21:57:19.302Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.ninjaone.com/docs/integrations/antivirus/sentinelone/understanding-sentinelone-api-tokens/": {
-      "hash": "4162e2f0180429a7434b7868cedd2707d3759991fc9964f96893bc7580d79e33",
+      "hash": "ae4f80b92381ac6279adb454035049fece6ce4981d0fe1a4937b8b8bd284a360",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:23.338Z",
+      "checked_at": "2026-11-30T21:57:20.302Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "fcc0bde87ead6965b2bf615ce4625541ed7cdb8e68737982b8852c02dec5ee01",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:20.910Z",
+      "checked_at": "2026-11-30T21:57:17.935Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

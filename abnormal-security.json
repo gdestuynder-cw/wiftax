@@ -1,28 +1,28 @@
 {
   "card": "abnormal-security",
-  "updated_at": "2026-11-23T20:59:28.767Z",
+  "updated_at": "2026-11-30T22:04:28.644Z",
   "urls": {
     "https://api.swaggerhub.com/apis/abnormal-security/abx/1.6.0": {
       "hash": "3d072f69a323adf697e985125454c6fa37ed452b0de4df404017be5dcd63da46",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:28.105Z",
+      "checked_at": "2026-11-30T21:48:26.995Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
     "https://abnormal.ai/platform/whats-new/rest-api-self-service-token-flexibility": {
-      "hash": "c3981d1d6ae03472ecc9cbd64a01062b47f7a39965b7f18c0f8cc68207b5a7ce",
+      "hash": "43b046d9ad628da8fb88492d13e242e61bde72bf215e406ec079cc284572eabd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:28.120Z",
+      "checked_at": "2026-11-30T21:48:27.282Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
     "https://docs.expel.io/connect-your-technology/a-c-integrations/abnormal-ai-setup-for-workbench": {
-      "hash": "5addac7de1b984b3d6be2dd319893fd41bb46e4066bbbf92449a3b4bbafdff39",
+      "hash": "a04362f91e9dd38d0840880e7a0ad08d17e5079b382b106eb58f074e316fa42b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:28.234Z",
+      "checked_at": "2026-11-30T21:48:27.321Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -30,15 +30,15 @@
       "hash": "f6bd8bd08da30b60f6f98e9db40bd4a52c0067cc6594d2691c632daafb25d505",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:28.600Z",
+      "checked_at": "2026-11-30T21:48:27.663Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://abnormal.ai/learning/api-based-email-security-features": {
-      "hash": "6ecb57eae9e136130fc133817f89e6ae63114b2a0cd3b6632406dfd738d9d829",
+      "hash": "716b13a58d43363f18f468661f78da101fdb38f6a9c58e17a98b13809b33fe0f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:29.121Z",
+      "checked_at": "2026-11-30T21:48:28.282Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "0922b7d8d35e09a2224e5dbd249ae057c4239f41540365828350925f7fe915d4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:30.122Z",
+      "checked_at": "2026-11-30T21:48:29.282Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "9c132ef5bb85b3aa251ecebf7e84d489a8355942fe33d319ad6548a1d541119f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:31.122Z",
+      "checked_at": "2026-11-30T21:48:30.284Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -62,7 +62,7 @@
       "hash": "e341c4092c533e2938dccd5c2ea01ea50ba8fbaeed9a9656acdbf2ef475bf78e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:32.123Z",
+      "checked_at": "2026-11-30T21:48:31.283Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,15 +70,15 @@
       "hash": "7654a716c62364458ff0ba9de2b082298b82fdf1cd1f5b9bef3841c22dae68db",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:33.123Z",
+      "checked_at": "2026-11-30T21:48:32.284Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://abnormal.ai/platform/whats-new/portal-enhancements-abnormal-app-store-deployment-overview-and-platform-integration": {
-      "hash": "c58218f1127236d2d84a85613f363d23676087877980170b62d1bd0c20697183",
+      "hash": "7b39e2afd067d962446cec70ebc9c97c6db08689286c41d29294d2bedaa3f077",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:34.123Z",
+      "checked_at": "2026-11-30T21:48:33.284Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -86,7 +86,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

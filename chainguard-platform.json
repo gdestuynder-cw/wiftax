@@ -1,12 +1,12 @@
 {
   "card": "chainguard-platform",
-  "updated_at": "2026-11-23T20:59:29.210Z",
+  "updated_at": "2026-11-30T22:04:28.905Z",
   "urls": {
     "https://edu.chainguard.dev/platform/administration/assumable-ids/assumable-ids.md": {
       "hash": "c4cc24e3a9520259711cbd3e7b111a1db094ddb254ada4c73e56bff72387deb4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:28.028Z",
+      "checked_at": "2026-11-30T21:50:23.071Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -14,15 +14,15 @@
       "hash": "1fc8d8b99901ce70421a938ae50621d203d2d88f8fa55e8f8dfb6ed9e8d4ef74",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:28.507Z",
+      "checked_at": "2026-11-30T21:50:23.678Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://edu.chainguard.dev/chainguard/containers/registry/authenticating.md": {
-      "hash": "d3054c6d8f9738aa49436204b01532fbc512927e1f3ce9eb96dc54894bf81634",
+      "hash": "9538830d1a4818be7fb2a95e32c9b7b4a80fd14d7019141368beca0be23a4c11",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:29.040Z",
+      "checked_at": "2026-11-30T21:50:24.070Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
@@ -30,7 +30,7 @@
       "hash": "6cdc7dcf9536a2952367e6f1d6f1caa2ce955edc4f78dd7822cb539d8cf15a47",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:30.040Z",
+      "checked_at": "2026-11-30T21:50:25.081Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,23 +38,23 @@
       "hash": "177e3462129eda69abe6ad9353c6e45087a36971a28a72b758d0f2de77e39439",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:31.039Z",
+      "checked_at": "2026-11-30T21:50:26.081Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://edu.chainguard.dev/api-v1.json": {
-      "hash": "7e953c7fbb396ca961400df7fba5e0fa1bb6f5e96244136cd16bdeea4b215632",
+      "hash": "66bb8dd32a3afc8578bd057561dd4e35bf45162d942fd8417bfd8c53b86ca6fd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:32.040Z",
+      "checked_at": "2026-11-30T21:50:27.080Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://edu.chainguard.dev/chainguard/containers/registry/pull-through-guides/ecr-pull-through.md": {
-      "hash": "762f007082e1dad0eaf57f43fd6d68a27ddf71df801eb90533f9a55a48b675f8",
+      "hash": "9ee0ad832bbabd99978fbd39cf77213b724474d3be3ec818aafc7a98445c746b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:33.040Z",
+      "checked_at": "2026-11-30T21:50:28.081Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "7c5fee858d8e3419be2c2a5626013261b2186ccf54dd87349a900cb3f8aa927f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:34.040Z",
+      "checked_at": "2026-11-30T21:50:29.080Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -70,7 +70,7 @@
       "hash": "03dfdce06acdded1f080a449d3fb53c0f9f124c1ef2c2c1aee0c2affa637d105",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:35.041Z",
+      "checked_at": "2026-11-30T21:50:30.080Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,31 +78,31 @@
       "hash": "b2d66ae23a45ea04000c456dbb768c82cc46bdb0c3b03801438b1ef78477ca20",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:36.041Z",
+      "checked_at": "2026-11-30T21:50:31.081Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://edu.chainguard.dev/chainguard/guardener/github/app-connections.md": {
-      "hash": "528aeb85eac2e5a36d0603e2cd665ffcccdcb7bb15d47d3b859b3feb0e2068c3",
+      "hash": "d97d81341969d271e045adbed507a09ff7edea5aed3943a671588873c0244349",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:37.040Z",
+      "checked_at": "2026-11-30T21:50:32.082Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://edu.chainguard.dev/platform/chainctl/chainctl-docs/chainctl_iam_account-associations_set_aws.md": {
-      "hash": "3d03fb1b9709685f2ceaa6743c7dd809264a6d3b4caf1627a9b5b002d613c1c9",
+      "hash": "a4ec7a8c45e0281a59be8db93648c43eef183ee52a243f8dcbcba6489e8548ef",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:38.041Z",
+      "checked_at": "2026-11-30T21:50:33.083Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://edu.chainguard.dev/platform/chainctl/chainctl-docs/chainctl_auth_pull-token_create.md": {
-      "hash": "62d2c92d73dc347299cff436d7405cef7772102e9f97bc1644e1778c3ccb4bc9",
+      "hash": "5058578785914c0217788a962a89ff055cac195af7f94226503f19b38253a20d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:39.041Z",
+      "checked_at": "2026-11-30T21:50:34.083Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -110,7 +110,7 @@
       "hash": "68f51312cee4ee3de0126404211a88a48fe4a89d34b59e3f27366969d8ce9e08",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:40.041Z",
+      "checked_at": "2026-11-30T21:50:35.083Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -118,7 +118,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

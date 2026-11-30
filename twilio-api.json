@@ -1,12 +1,12 @@
 {
   "card": "twilio-api",
-  "updated_at": "2026-11-23T20:59:49.667Z",
+  "updated_at": "2026-11-30T22:04:42.393Z",
   "urls": {
     "https://www.twilio.com/en-us/changelog/oauth-public-beta": {
       "hash": "ad3bf03233a88813168c614b0aa96b6ae50b42a796022b9e0d2401ab60b15780",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:57:36.697Z",
+      "checked_at": "2026-11-30T22:02:36.087Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -14,7 +14,7 @@
       "hash": "53df7811aa51e81ea55a1aa2d566d01d971dbedf72d0bfeddebc62b0f0ad81de",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:57:37.702Z",
+      "checked_at": "2026-11-30T22:02:37.087Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,7 +22,7 @@
       "hash": "94c57d5f013e55790161b284c1463abf3ff477226b4440e389cbef6b9e5714d4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:57:38.702Z",
+      "checked_at": "2026-11-30T22:02:38.088Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "d25e695a487b27c58d4083534d70c2c9d43d1d12981cbe42ece9db0ef01ef147",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:57:39.703Z",
+      "checked_at": "2026-11-30T22:02:39.088Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "e929fa7b91648e291aad343b0b38c0d2e0c6faae2dac50034720aefe0c2683ae",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:57:40.702Z",
+      "checked_at": "2026-11-30T22:02:40.087Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "645a2ff0b362c5a1abcf2485f5c4b814f877075040ee6faa6c981be437966e0f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:57:41.703Z",
+      "checked_at": "2026-11-30T22:02:41.087Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "9cabe1b5240d975f553772008850b1089089a1b5d8c55e2ada25292308833cf8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:57:42.702Z",
+      "checked_at": "2026-11-30T22:02:42.087Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "1b3f98415a7e92a81e0548a945ce5c5354642ae42a37a96cca0a59b2ebf6c6ed",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:57:43.703Z",
+      "checked_at": "2026-11-30T22:02:43.089Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "4a69871f1f7091e5e86b16a45729f4ac2adfaa93b1d425ad9411c4352ee8290d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:57:44.705Z",
+      "checked_at": "2026-11-30T22:02:44.090Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,7 +78,7 @@
       "hash": "187771b658d063d125eeb6150559bd7dbf6ff167ca66074a1d51a73872a4d971",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:57:45.704Z",
+      "checked_at": "2026-11-30T22:02:45.091Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -86,7 +86,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

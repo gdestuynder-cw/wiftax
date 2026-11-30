@@ -1,116 +1,116 @@
 {
   "card": "akeyless-platform",
-  "updated_at": "2026-11-23T20:59:28.874Z",
+  "updated_at": "2026-11-30T22:04:28.706Z",
   "urls": {
     "https://docs.akeyless.io/docs/auth-with-oauth-jwt": {
-      "hash": "1029e0604e3a03759a9c902de24bd9ac1a5a5816064c61c34056c2f41b55fd22",
+      "hash": "7ea0aa34f699bba8c59ca30fa15eaa9776f6f1f5a6943713fc6f7598c6bc2b20",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:44.361Z",
+      "checked_at": "2026-11-30T21:48:42.420Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.akeyless.io/docs/cli-ref-auth": {
-      "hash": "ff21e40bfba59d4568e76dc69eac96d15a3ed0b21a50c354143b5c1db37e5ae1",
+      "hash": "b4646f9aaf6a35058d66dd59ddc30c3080244c1ada1e032f3b3588a3ba76f29e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:45.361Z",
+      "checked_at": "2026-11-30T21:48:43.420Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.akeyless.io/docs/sub-claims": {
-      "hash": "121d7ec6482cc13662cc9907cff06dfbe63cb7e0c98f8aebe884685d944efbd2",
+      "hash": "c0d0ec7d547f722ad2e2f072f3958bb406354dbd649b8e7d73dea77bc8baecc2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:46.361Z",
+      "checked_at": "2026-11-30T21:48:44.419Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.akeyless.io/docs/github-action": {
-      "hash": "e0e1e9ebf254ce93fcf3b6a5b953009e4a7e397087ee654235adc3c236cdd572",
+      "hash": "c2732329b6da1513f945c416e0d3cd27c2c29328bc9efb3f29ca700f1000e2c1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:47.361Z",
+      "checked_at": "2026-11-30T21:48:45.455Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.akeyless.io/docs/access-and-authentication-methods": {
-      "hash": "af006e8ae75d155492dd9b04bc7b98c47aaffd79a3e20f642a6e95105058075e",
+      "hash": "cdc5f040cdf9c040d31ee0300af26866a9f34a1ac228d495846d7a877f89e5e3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:48.379Z",
+      "checked_at": "2026-11-30T21:48:46.455Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.akeyless.io/docs/aws-targets": {
-      "hash": "7cbd361f725b59926cd6ba3646d148bf1e60f9eb04c4954a014ec38bab87c5b4",
+      "hash": "3bcc478353b0a0ae195407c8169f4c22fb7b87775c848d87ad20f3a3c4f434ee",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:49.447Z",
+      "checked_at": "2026-11-30T21:48:47.486Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.akeyless.io/docs/gcp-targets": {
-      "hash": "2d806245fa2575bffaa3a14ce99f882340f994314e69155dda726c489f623345",
+      "hash": "feb16d9336bcf99afd0df9928e819a92a2213543040f33ff14aa73c8ae3ca936",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:50.483Z",
+      "checked_at": "2026-11-30T21:48:48.486Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.akeyless.io/docs/azure-targets": {
-      "hash": "ec731f5a9a0318abc646b0d8865021e170db32fa518df63008048d3acf90f7c4",
+      "hash": "5de3c874557990a66ea1a4990e55b4bca74d03755a698159706b323e3b9f93da",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:51.483Z",
+      "checked_at": "2026-11-30T21:48:49.487Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.akeyless.io/docs/okta-target": {
-      "hash": "29deed475cd5bb612e891f7567e806012ff5e34a35931f2b09b4ebd1e19b63b1",
+      "hash": "8c868a65334b35d85761c41a2fb73efd974fac19f41441fe8efeaa2df6c86b30",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:52.493Z",
+      "checked_at": "2026-11-30T21:48:50.549Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.akeyless.io/docs/github-target": {
-      "hash": "31d20da404072f46706c993d98bbf74d43f03799d7c3c13d1c1088f4695994eb",
+      "hash": "0644ce4203bf133819c6df4ba9a1d51f06a855ad1da05844e519443089f85809",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:53.493Z",
+      "checked_at": "2026-11-30T21:48:51.549Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.akeyless.io/docs/salesforce-target": {
-      "hash": "2af966cfd2388b4020305fffe012c7c8de4f85d00a83a7384f66f96aba5a3c1a",
+      "hash": "eb039d75b02e7bbcf641b347272da5b416428bd5361baa18e65a5cd77e501286",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:54.492Z",
+      "checked_at": "2026-11-30T21:48:52.549Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.akeyless.io/docs/database-targets": {
-      "hash": "6f06044bcf891116cbe665da1f3b98e353b0d799c3f1d26a36bd7b6e4d642e63",
+      "hash": "aa8e0ae45d5807b88f4a463a23fa94e631753121c484fdb79f2bfb2006647ba5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:55.493Z",
+      "checked_at": "2026-11-30T21:48:53.549Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.akeyless.io/docs/account-settings": {
-      "hash": "483118f271c7c7309ae475a3eb6f792e827c53ac651c63895a5a8875f4ad0a72",
+      "hash": "00228fb31476b117419cce3a47075ae41385aeed1e158cdf19b98870bdae7246",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:56.493Z",
+      "checked_at": "2026-11-30T21:48:54.550Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.akeyless.io/docs/auth-with-api-key": {
-      "hash": "c575fbc7912f8ccb406efde43f1e1b1fe2e109a1ac0c6c9b59476c7169e6e72f",
+      "hash": "d0509f5d0166184f1c950b37712e708c4d77a95245826d2817c39c4a353709fc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:57.494Z",
+      "checked_at": "2026-11-30T21:48:55.550Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -118,7 +118,7 @@
       "hash": "8a7e46140b9a44b687a4b2e1231ebc0cd4c4ae114cea419e81f9804abf5bbf17",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:51.420Z",
+      "checked_at": "2026-11-30T21:48:49.471Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -126,7 +126,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

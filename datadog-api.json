@@ -1,20 +1,20 @@
 {
   "card": "datadog-api",
-  "updated_at": "2026-11-23T20:59:29.973Z",
+  "updated_at": "2026-11-30T22:04:29.368Z",
   "urls": {
     "https://docs.datadoghq.com/account_management/workload_identity_federation/": {
       "hash": "5038942de28b02d2ba419f05cc74a8b62518605fa3bd47631576a3e084e580d9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:13.860Z",
+      "checked_at": "2026-11-30T21:52:14.109Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.datadoghq.com/account_management/api-app-keys/": {
-      "hash": "5095009320ead6b98687d9dce0680fb69408f9d3e1c402c881c261ae26c39e7e",
+      "hash": "1286eb1b3fca7f62749210ed12fbf70309a76104e8210f22f6a0c6f3ec051740",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:14.860Z",
+      "checked_at": "2026-11-30T21:52:15.129Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -22,7 +22,7 @@
       "hash": "6d425327e0240ede592db8dcf05fcddf10d2aff900a209b00d4edad59511705b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:15.860Z",
+      "checked_at": "2026-11-30T21:52:16.147Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,15 +30,15 @@
       "hash": "2a917e7e4e3fe49c8df445b676afd23ca43748ee567f6d2cfc62e7318e15e2b4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:16.861Z",
+      "checked_at": "2026-11-30T21:52:17.147Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.datadoghq.com/integrations/amazon_web_services/": {
-      "hash": "b8183fb911981eb71f5b9a544ac34c7979a981ed8ed73da5b9573f2a692d0d40",
+      "hash": "9d623bc24f4d322b55c283c64897e790151209873d1dd98e1e18e484a72ec899",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:17.861Z",
+      "checked_at": "2026-11-30T21:52:18.241Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,15 +46,15 @@
       "hash": "41496c0254d74ca9d6859b818b81cf343e5069edd301f32f82d8040b3870ac21",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:18.860Z",
+      "checked_at": "2026-11-30T21:52:19.240Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.datadoghq.com/integrations/guide/azure-manual-setup/": {
-      "hash": "6c1020e2b528dd420735d254f14722f69d1dd711baa77274ae5dbee612e2373e",
+      "hash": "31a513389e955dd7667324917ef5ecb3ad1b29ba7da96cc9e61615b072eee4cd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:19.861Z",
+      "checked_at": "2026-11-30T21:52:20.240Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -62,7 +62,7 @@
       "hash": "684516c8b7a74b15cfb01db44c55693de926cea514314091a625a3df8a010dda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:20.862Z",
+      "checked_at": "2026-11-30T21:52:21.242Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,23 +70,23 @@
       "hash": "0968eaa4a0e369e79eb108082f656cc82a6301864e840f551ef779841fbf2ab0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:21.862Z",
+      "checked_at": "2026-11-30T21:52:22.243Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.datadoghq.com/api/latest/scopes/": {
-      "hash": "8e5b688aacf9c0fbc88cb4558463d30319a21e337c8cfb9946d1da474c36ed2b",
+      "hash": "e822d1d91282b2270620bb230f04792a369176d0d106bbdfd1309ef407f000d5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:22.863Z",
+      "checked_at": "2026-11-30T21:52:23.244Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://raw.githubusercontent.com/DataDog/datadog-api-client-python/master/.generator/schemas/v2/openapi.yaml": {
-      "hash": "72eb301f32c9d2a7c49dfafd2fe81eb590c52e98399147fee577faae11a492cf",
+      "hash": "c2ad5a907356cb75b48fc8e01123e8b1cd18a85ff1bb289da9d78b143a006e4f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:17.892Z",
+      "checked_at": "2026-11-30T21:52:18.239Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -94,7 +94,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

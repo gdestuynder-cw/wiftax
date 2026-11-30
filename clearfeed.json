@@ -1,12 +1,12 @@
 {
   "card": "clearfeed",
-  "updated_at": "2026-11-23T20:59:29.678Z",
+  "updated_at": "2026-11-30T22:04:29.196Z",
   "urls": {
     "https://docs.clearfeed.ai/api/quick-start/authentication-guide.md": {
       "hash": "73f27720096858bcee4347b78b25fb73823ed2c9aff1c521658d56a476bf9d44",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:53.433Z",
+      "checked_at": "2026-11-30T21:50:53.296Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -14,7 +14,7 @@
       "hash": "97ad936e721e673aaab2bd080a49d3d747815247c2d3238578a76229f14e1fe5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:54.455Z",
+      "checked_at": "2026-11-30T21:50:54.297Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
@@ -22,23 +22,23 @@
       "hash": "d7347ea64e33dc5381bf6c9f3e083ba8cfd0be6b0bc02cd0263255a64c41e905",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:55.455Z",
+      "checked_at": "2026-11-30T21:50:55.297Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.clearfeed.ai/clearfeed-help-center/integrations/jira.md": {
-      "hash": "64bc08649b5f1eda5a1f1df34ec9f40f63c0760863282c9dbe1e797674a824ce",
+      "hash": "284937cce56a903782fd0475d15b7f03ebf1029f58bf483e87d8c617b9715b21",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:56.466Z",
+      "checked_at": "2026-11-30T21:50:56.298Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.clearfeed.ai/clearfeed-help-center/integrations/freshdesk.md": {
-      "hash": "d060248a6dbd772a3ffe3a6159b309e73634c883552696223cecb29ddf2eb9ec",
+      "hash": "853239384b20ff9da4b6bce3efc76d6e9ee19b85719495023ccb08e986868a0f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:57.466Z",
+      "checked_at": "2026-11-30T21:50:57.299Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "5d09d8ada6a52145f50c9005c429fa45c825d2e78d46c459d7816ab3b23c628f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:58.466Z",
+      "checked_at": "2026-11-30T21:50:58.299Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "5713fb69fb0817a04f9a757bbb215e90125e3c52ce0dce653d216d1e2e0f7e2f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:45:59.482Z",
+      "checked_at": "2026-11-30T21:50:59.300Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,15 +62,15 @@
       "hash": "d7ecdcd4cad66a0abdbef94fd8679669eb80bf48d730379a899f47cfe24e6759",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:00.482Z",
-      "quotes_found": 1,
+      "checked_at": "2026-11-30T21:51:00.301Z",
+      "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.clearfeed.ai/api/llms.txt": {
       "hash": "b98f0390943430760688a54218705d47bdad17ffbd492820a77536bb32068026",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:01.482Z",
+      "checked_at": "2026-11-30T21:51:01.301Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
@@ -78,7 +78,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

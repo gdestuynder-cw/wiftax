@@ -1,12 +1,12 @@
 {
   "card": "rewind-backups",
-  "updated_at": "2026-11-23T20:59:38.850Z",
+  "updated_at": "2026-11-30T22:04:35.287Z",
   "urls": {
     "https://docs.developer.rewind.com/authentication": {
       "hash": "587dfea98095ab6139e728744b741423fdc4c2b0f5980fe365b5eaa2d87399e6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:47.916Z",
+      "checked_at": "2026-11-30T21:59:47.714Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -14,63 +14,63 @@
       "hash": "5bea3b59b6c25d75c0bef404979a7ab6e1f87ce042587a36f298333e6cdbb17f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:48.935Z",
+      "checked_at": "2026-11-30T21:59:48.715Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.rewind.com/api/v2/help_center/en-us/articles/55034361423771.json": {
-      "hash": "0430360811cac41e1c4321780d1fe1c98ffc4b1ce4c7f853282e4d6aa6d55108",
+      "hash": "a9b564d9bee50bf50674102db40868d4c4527407f39fa1c85994fca8a98ee4a8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:48.934Z",
-      "quotes_found": 3,
+      "checked_at": "2026-11-30T21:59:48.275Z",
+      "quotes_found": 4,
       "quotes_total": 4
     },
     "https://help.rewind.com/api/v2/help_center/en-us/articles/28773774205467.json": {
-      "hash": "01fe4dc72edfabbade1112f82fa5e281e922b815e0dac9c61db7c59d524e6990",
+      "hash": "7801d99d60624a7ed6e97a6394a34f376f26cec7703e7cf66439ac580a6999d1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:49.935Z",
+      "checked_at": "2026-11-30T21:59:49.276Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.rewind.com/api/v2/help_center/en-us/articles/57456063676699.json": {
-      "hash": "ede338b48cf09d30646bfbde255a9231a1d7965d2aa1645450035396dcae5002",
+      "hash": "81ff0a95f71e6c0151f7fb0d8e253c34c29f132611a46361424b14bd3eaaa933",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:50.936Z",
+      "checked_at": "2026-11-30T21:59:50.276Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.rewind.com/api/v2/help_center/en-us/articles/30468763050395.json": {
-      "hash": "11412da473e25791011340a706aba9b1365597725ca80054acc9f236dcfb85f1",
+      "hash": "9d784ef6cf07aeeddae0246c8dd574d0596de56c813fad9f4111b8e8b7b78b67",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:51.936Z",
+      "checked_at": "2026-11-30T21:59:51.277Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.rewind.com/api/v2/help_center/en-us/articles/29326725327643.json": {
-      "hash": "45e781ee733a33582f44cf359b5ae6d0febc7212a7a8b5e5f9f50ff8468751b6",
+      "hash": "4783d1401d8030f88b8a4ac5ba8ef15f6183ef4705262343714599b1de51eae2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:52.937Z",
+      "checked_at": "2026-11-30T21:59:52.277Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.rewind.com/api/v2/help_center/en-us/articles/49993169157531.json": {
-      "hash": "7252f2d19dbee8b386cad9ba52f92f9afe2dc14ab81847ab94cd03fb6cb81ef7",
+      "hash": "2bb0722edf6df9f68419ca89b27f788f8a1e9c7194bb21ee3fecb14a1512c1a2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:53.937Z",
-      "quotes_found": 0,
+      "checked_at": "2026-11-30T21:59:53.277Z",
+      "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.rewind.com/api/v2/help_center/en-us/articles/28786333674139.json": {
-      "hash": "034ac182c17603ab8e1d58ffe941826b290c67a5fa4e41dca4878efee35e68f9",
+      "hash": "7fd3bb5d4e7543b35c6ce4e92c6f3c47affba75cca09b97beed67c22bf423c03",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:54:54.936Z",
+      "checked_at": "2026-11-30T21:59:54.278Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,7 +78,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

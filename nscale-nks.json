@@ -1,12 +1,12 @@
 {
   "card": "nscale-nks",
-  "updated_at": "2026-11-23T20:59:37.747Z",
+  "updated_at": "2026-11-30T22:04:34.598Z",
   "urls": {
     "https://docs.nscale.com/docs/platform-services/managed-kubernetes.md": {
       "hash": "a90414bf53347656bcaa14e44e40fd956f5b0b902bbec5a6d6c4885bf8102f4d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:23.048Z",
+      "checked_at": "2026-11-30T21:57:20.075Z",
       "quotes_found": 8,
       "quotes_total": 8
     },
@@ -14,7 +14,7 @@
       "hash": "cf74686da13d536aaad48af1057a63bea2af5b926d9376b96ec2be00ba20aa74",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:23.496Z",
+      "checked_at": "2026-11-30T21:57:20.431Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -22,15 +22,15 @@
       "hash": "879d4cdbd1cceacf3dfec15c036403a45a9d97abf6d188d34ca75bd26cc8bccb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:24.261Z",
+      "checked_at": "2026-11-30T21:57:21.075Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://raw.githubusercontent.com/nscaledev/openapi/main/identity/latest/openapi.yaml": {
-      "hash": "e2fb5b98e4545dcfc2e5c69e6f2432a769e580f2b08dfc4d1041aa2d5faa8773",
+      "hash": "d9070a227ab4d6ae269562c47cb662c8c13ff609d53ee5783e6974c09598ce07",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:24.496Z",
+      "checked_at": "2026-11-30T21:57:21.431Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,15 +38,15 @@
       "hash": "b6b4cfea0a5757a8d72fb9a6e654e344982cffc8c1a8a8faa0205bbe4ef5420c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:25.497Z",
+      "checked_at": "2026-11-30T21:57:22.431Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.nscale.com/api-reference/service-accounts/rotate-service-account-token.md": {
-      "hash": "21cd7c3b8b985990ae50b39b95794f816856db991666e4ac191ce7caf90c3502",
+      "hash": "e485084c5e8db1d2bda8caf23435f3a18ddf937ef2ceb11a08ad04a61487db40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:25.260Z",
+      "checked_at": "2026-11-30T21:57:22.076Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "667ea2f9fa8bc9ff790360ab0ef463b4c6a3496e05be8095f85840ab1ee70ce6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:52:26.261Z",
+      "checked_at": "2026-11-30T21:57:23.076Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

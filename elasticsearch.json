@@ -1,12 +1,12 @@
 {
   "card": "elasticsearch",
-  "updated_at": "2026-11-23T20:59:32.080Z",
+  "updated_at": "2026-11-30T22:04:30.783Z",
   "urls": {
     "https://www.elastic.co/docs/deploy-manage/users-roles/cluster-or-deployment-auth/jwt": {
       "hash": "950e20a00fc99af993a99978eb78c42cbf1ea7294ed7126bd066ff77951f9ff5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:56.326Z",
+      "checked_at": "2026-11-30T21:53:56.892Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
@@ -14,7 +14,7 @@
       "hash": "a22b2c3769d7393c400a9e6b207383495d9b7bdb11d816833141c727e4b813ea",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:57.326Z",
+      "checked_at": "2026-11-30T21:53:57.892Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,15 +22,15 @@
       "hash": "1d5a16025de55f90429983dae1180a825b11a78a1089d57223ee0beb8fdd4865",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:58.326Z",
+      "checked_at": "2026-11-30T21:53:58.893Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.elastic.co/docs/deploy-manage/deploy/elastic-cloud/differences-from-other-elasticsearch-offerings": {
-      "hash": "6eca1dd81ae3858458290732b8a3888dda2784771066744599664e52ce70c086",
+      "hash": "b7e5e35f287f54b37257c963d6b9e80993b3f054afd9f30af3265a09174968ab",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:59.327Z",
+      "checked_at": "2026-11-30T21:53:59.894Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "307433067517d6994fc0d682aff8be3ed2c7a922c1edce0b8306046f98896bc9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:49:00.327Z",
+      "checked_at": "2026-11-30T21:54:00.895Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -46,7 +46,7 @@
       "hash": "909999b014948d4f3ee72af36d70fb254060250f16553237c5703e057971c5f9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:49:01.327Z",
+      "checked_at": "2026-11-30T21:54:01.896Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "5c05cd480e41f697d4660352a0d582e7d8926d4a4fe15e59b9da404a09c3421f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:49:02.328Z",
+      "checked_at": "2026-11-30T21:54:02.896Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "9fa57c0970c9e4ed0750f4ca9335ef656d8b4985d1bb1a814d451cabd54860ff",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:43.318Z",
+      "checked_at": "2026-11-30T21:53:43.886Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "dd024067d43b0026da9594048a985bca1977d44acf400a45c65cc54ee0fde1da",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:44.318Z",
+      "checked_at": "2026-11-30T21:53:44.886Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,31 +78,31 @@
       "hash": "09eae688f1b15c8720ebaa60c5a09a1d576b42c718d9e13e44144c32d9a3dbda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:45.319Z",
+      "checked_at": "2026-11-30T21:53:45.887Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-amazonbedrock": {
-      "hash": "f10eae0b446f6f3d50af360daf471e388b003abd7efa97270f48616a3165d1b6",
+      "hash": "f2e54ef30bf6753c0d2a815ed4fbc76d6688ea72f86b88929c99b1c62ae7dcb5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:49:03.329Z",
+      "checked_at": "2026-11-30T21:54:03.898Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-googlevertexai": {
-      "hash": "a42f05559aa004c09406172603ecb32c639342cd8a07104b6737b51c7b7fcd1e",
+      "hash": "1ea57597ef344d2df10ed11b2f4c8da2eab064be01dbff143861eb9b034939d6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:49:04.329Z",
+      "checked_at": "2026-11-30T21:54:04.898Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-create-api-key": {
-      "hash": "c9060983c2543007c7e4430029414cd7dadb5eea94acc065ce14977e07092dad",
+      "hash": "036d3b5ff8770446eef2e568e3f98d4f2f8c697a99b78c88f3e063eb0bf142e7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:49:05.330Z",
+      "checked_at": "2026-11-30T21:54:05.899Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -110,15 +110,15 @@
       "hash": "e46def6a4ee9a2cce16e08f16e6b9d83586b2ef9f8e47adbb7bdb6b65aa8a3a1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:49:06.330Z",
+      "checked_at": "2026-11-30T21:54:06.900Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-invalidate-api-key": {
-      "hash": "b0d4830079eb33702b84fda44bf87f009ca2f8a79af96976d88185ac3560e6b8",
+      "hash": "20459adcbb7a35fbe7f28c04ac572e17841c921f597259f539b2a22aac6b8c18",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:49:07.330Z",
+      "checked_at": "2026-11-30T21:54:07.900Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -126,15 +126,15 @@
       "hash": "8be6ea8ce1a4b297b269befdf31362382cb769fefcb3d9ac891b3933645c442b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:49:08.347Z",
+      "checked_at": "2026-11-30T21:54:08.901Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-get-api-key": {
-      "hash": "404947d17a7f5e44153e495415ecc8275d96b103836e617a66d4e56cd57dede0",
+      "hash": "8a08a20e26dc6bd185de53f49dd751d85b0161a055f0c26a70acfcb14d3872cf",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:49:09.347Z",
+      "checked_at": "2026-11-30T21:54:09.901Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -142,7 +142,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

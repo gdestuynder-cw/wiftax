@@ -1,12 +1,12 @@
 {
   "card": "zapier",
-  "updated_at": "2026-11-23T20:59:49.845Z",
+  "updated_at": "2026-11-30T22:04:42.509Z",
   "urls": {
     "https://docs.zapier.com/sdk/deploy.md": {
       "hash": "3e5240e9ca8f626f45e175123f87553b642a08c9f95deb50772718ab46bd9c51",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:56.666Z",
+      "checked_at": "2026-11-30T22:03:56.636Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -14,7 +14,7 @@
       "hash": "0a4bef27f5ef3a2fc7f396c5dc44eb0f48792fb96ec345f885ba2fd563a3da30",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:57.666Z",
+      "checked_at": "2026-11-30T22:03:57.636Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,7 +22,7 @@
       "hash": "637e4c879ff030145366d37a24d5bd601580b738ab98c91fcdf8fd66ce6ed8a3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:58.667Z",
+      "checked_at": "2026-11-30T22:03:58.636Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "81cd189609e9d844be2b8d56c0e6c7011bec6c1406ff2e54bce1b48deee1ba88",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:59.668Z",
+      "checked_at": "2026-11-30T22:03:59.636Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "f64ba6e7291276f4fb6c08483ed2cc3af73b29787363d090e5e0cee673325f3b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:59:00.668Z",
+      "checked_at": "2026-11-30T22:04:00.637Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -46,7 +46,7 @@
       "hash": "58bee7e6b3ea2287b7d2ac374b6c8194d55521c7c4e881cebc9925f4ea3eaf0d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:59:01.668Z",
+      "checked_at": "2026-11-30T22:04:01.637Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "bf78e95782821b18d9435adfa367a4657b051e372427241577e2fcb2bc9f5ac1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:59:02.667Z",
+      "checked_at": "2026-11-30T22:04:02.638Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -62,15 +62,15 @@
       "hash": "b6247d6c6ba9c14f9686c79930dbec0ea3d0488307e49dedf02df88556204646",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:58.692Z",
+      "checked_at": "2026-11-30T22:03:58.667Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.zapier.com/sdk/reference.md": {
-      "hash": "903d134c3334dc207728ee73ebb7eba7c60db856d6875b962f4ac1b02f4a308d",
+      "hash": "e43991ed5767f25e88e0bcf106d67971999c3e3664da8f58047988fd7f367054",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:59:03.668Z",
+      "checked_at": "2026-11-30T22:04:03.638Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
@@ -78,7 +78,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

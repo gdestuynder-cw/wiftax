@@ -1,20 +1,20 @@
 {
   "card": "baseten",
-  "updated_at": "2026-11-23T20:59:29.116Z",
+  "updated_at": "2026-11-30T22:04:28.854Z",
   "urls": {
     "https://docs.baseten.co/organization/api-keys.md": {
-      "hash": "55cbe47cf63ce84723e3f85094741c7f50c329da507b38cfcbc2a6e7fdeaf992",
+      "hash": "77ef6bb3e27fe72bd30a770e666dff5714afe0c65b0d4290d77bcf4d489c7b58",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:39.522Z",
-      "quotes_found": 8,
-      "quotes_total": 10
+      "checked_at": "2026-11-30T21:49:35.861Z",
+      "quotes_found": 11,
+      "quotes_total": 11
     },
     "https://docs.baseten.co/deployment/ci-cd.md": {
       "hash": "97509dc38934abcc0d4c9606617399288f4153e5d5dd27552efa5dddec778d66",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:40.522Z",
+      "checked_at": "2026-11-30T21:49:36.861Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "12fb6179422028fe78a147b901760547fb998da541f4e8ad17d38304b7990afd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:41.522Z",
+      "checked_at": "2026-11-30T21:49:37.861Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,31 +30,31 @@
       "hash": "ffbfcbf209570a5f04366985de82839084966ac353cae50a82a185cd8335d2bd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:40.397Z",
+      "checked_at": "2026-11-30T21:49:36.817Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.baseten.co/sandboxes/authentication.md": {
-      "hash": "013710713ae239199a912d1fdd273da9b9362bf06acc6b7bb10b0d7636b987fb",
+      "hash": "661fcc8ce086917b2eb98a7ea22a154281d910e1e7b2fed3ff20dbee027393e8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:42.523Z",
+      "checked_at": "2026-11-30T21:49:38.862Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.baseten.co/reference/management-api/volumes/create-a-volume-access-token.md": {
-      "hash": "b3636d480c1f4a029ace2df9dffd7b7003f87a4f18ab0dd8c8a49df13db9f8cf",
+      "hash": "16c71f5c5f8e739c9781f64911c7362db49da6ae5dcc11de55f8aedc94d6751f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:43.523Z",
+      "checked_at": "2026-11-30T21:49:39.864Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.baseten.co/reference/cli/truss/auth.md": {
-      "hash": "6c19de918b925e98da61d4c5cc18653126b20ed9a609bfa89a03bf5f3cd93dc8",
+      "hash": "27999bfa6d97f90030ead94296aa6b4eb86cc5731ad9b2463ff1d804c10452b2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:44.523Z",
+      "checked_at": "2026-11-30T21:49:40.865Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,15 +62,15 @@
       "hash": "cc63ed882ffe2a767cc8e84a63cb4b58f49e132bf9275ca16441f2f0c759ca0a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:45.524Z",
-      "quotes_found": 0,
-      "quotes_total": 5
+      "checked_at": "2026-11-30T21:49:41.865Z",
+      "quotes_found": 6,
+      "quotes_total": 6
     },
     "https://docs.baseten.co/organization/aws-assume-role.md": {
       "hash": "eb88f31254df0b02b75e2675aa5de56b64396eb347ccaaeb9683769fc22401b9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:46.525Z",
+      "checked_at": "2026-11-30T21:49:42.865Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,7 +78,7 @@
       "hash": "073e7f8a36e4e9fbc8a7d71990961c9af294aaeecd3e59f2d8018e369f66203f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:47.525Z",
+      "checked_at": "2026-11-30T21:49:43.865Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -86,15 +86,15 @@
       "hash": "d1fa6680e270477797b0d7f34a16b32d816828b9fb2f355585c899599b3d65c1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:48.526Z",
+      "checked_at": "2026-11-30T21:49:44.865Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.baseten.co/development/model/dependencies.md": {
-      "hash": "20e0612879e47ec78d0ec5cc8f3d5927f13dc220e9d8f566cf1357aac22181f0",
+      "hash": "7ac4bc5e36e341a551ee4a9ccae2cfd693f2f5e2edc9116a40c6ad616b17095e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:49.599Z",
+      "checked_at": "2026-11-30T21:49:45.866Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -102,23 +102,23 @@
       "hash": "0f0e1b8879afcb0e4558d5ec1aa66bb93985aa5143c31201345b19058111dfc5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:50.599Z",
-      "quotes_found": 0,
+      "checked_at": "2026-11-30T21:49:46.867Z",
+      "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.baseten.co/organization/audit-logs.md": {
       "hash": "2972cb81891a84262bccef98baf60389829b9b804a34ac19b9a8e78e096beca0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:51.599Z",
-      "quotes_found": 0,
+      "checked_at": "2026-11-30T21:49:47.867Z",
+      "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.baseten.co/reference/management-api/api-keys/creates-an-api-key.md": {
       "hash": "433d58b5e5cb6cbee77be31cc9f4c8abe53e763bd82dddc2367f0ca03170fd62",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:53.060Z",
+      "checked_at": "2026-11-30T21:49:48.867Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -126,7 +126,7 @@
       "hash": "e02b4dc16985c863a260ed2d50295aa91afd37f06e883bc00b0374d1651a5313",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:54.060Z",
+      "checked_at": "2026-11-30T21:49:49.867Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -134,7 +134,7 @@
       "hash": "994c49ada07eb443d546f37f47e11131d2ff3caa997f53157e1696f89d27b70e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:55.339Z",
+      "checked_at": "2026-11-30T21:49:50.868Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -142,7 +142,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

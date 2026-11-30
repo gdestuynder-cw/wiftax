@@ -1,28 +1,28 @@
 {
   "card": "cyberark-identity-platform",
-  "updated_at": "2026-11-23T20:59:29.898Z",
+  "updated_at": "2026-11-30T22:04:29.323Z",
   "urls": {
     "https://docs.cyberark.com/identity/latest/en/content/coreservices/getstarted/usersadd.htm": {
-      "hash": "49ba36c724c3c726afb6b0c45007fc5cabff0bad3dd6fb98d8aa2462415876f2",
+      "hash": "f9d7e1436b445f57dabc61ee002f70601b8e9441d3e126f8644ce797b190d19f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:08.105Z",
+      "checked_at": "2026-11-30T21:52:08.075Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
     "https://docs.cyberark.com/identity/latest/en/content/developer/oauth/client-cred-flow.htm": {
-      "hash": "19a1b02c7edbecbf65f3dd2101189e4ba41831668df0e0b742839c0238f622ae",
+      "hash": "c1d9094514c0ddfd68b8981aa7a88b8c8877e2836ddcf7174b5b99a24a7c91e1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:09.106Z",
+      "checked_at": "2026-11-30T21:52:09.076Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/identity/latest/en/content/coreservices/authenticate/oauth2-client.htm": {
-      "hash": "7beea24a0e605d575a20deaa7164d194f4d0fb414a2cb4766a94a89b06ef1ea5",
+      "hash": "a01051000d6783997d4d82de0c58885cf2e29fe940dd722baa6e168471a38152",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:10.107Z",
+      "checked_at": "2026-11-30T21:52:10.077Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "dbd3a25e4a22c6e1449cbebedf49f17ffe9bb742b4d922d022d0d975a7f9aa88",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:11.106Z",
+      "checked_at": "2026-11-30T21:52:11.078Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,71 +38,71 @@
       "hash": "4424b8493aaaf5501fa9bd505ae56fe16701792d74a5b205b5b09162cd4ffbda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:04.125Z",
+      "checked_at": "2026-11-30T21:52:04.109Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/setup/latest/en/content/ispss-deployment/ispss/ispss-api-authentication.htm": {
-      "hash": "7db33b29098ff0dc828e291f5f7f70e6937331fce8cf8e54678a4bb8da285cca",
+      "hash": "3f253b6d6af137c88df637ab0a78c5c1a72d10fe40dec4afe28bd141d3260b57",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:12.107Z",
+      "checked_at": "2026-11-30T21:52:12.079Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/secrets-hub-privilege-cloud/latest/en/secretshubcontent/aws-config/": {
-      "hash": "0880f49f7900d827fed31e9c011cfb941c82b11a2ecf069b92f3b777275c8818",
+      "hash": "009b0bbe9f0fcd8a5d69cb55fcb1987dc5f596403ad56ba05f0338b5609ee541",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:13.107Z",
+      "checked_at": "2026-11-30T21:52:13.079Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.cyberark.com/secrets-hub-privilege-cloud/latest/en/secretshubcontent/sh-azure-federated-authentication/": {
-      "hash": "3a5236f9fba4309e0a794314bda59f043d472d47769bd69ecc6835224af79766",
+      "hash": "54a422d012c832429f11758eae67ae61e05e0729bdb50338299ae81dc31bf942",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:14.106Z",
+      "checked_at": "2026-11-30T21:52:14.080Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.cyberark.com/secrets-hub-privilege-cloud/latest/en/secretshubcontent/sh-gcp-configure-role/": {
-      "hash": "71a842ccb556e020fcb53ed6b2d1f49f59513f33d5feb92ef5e30c17ee25cd67",
+      "hash": "bea6ad16979f98915b5484790ee7543d1f1c5c26d2642b94d4c33194ec55fefb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:15.107Z",
+      "checked_at": "2026-11-30T21:52:15.080Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/secrets-hub-privilege-cloud/latest/en/secretshubcontent/sh-hashi-config/": {
-      "hash": "c50e6daf309960dfd73999eecff383185063267f8b12d3149a121a27ffd84c82",
+      "hash": "fe78a5dfb16ed370ccb22395f9d23b0bd1c63a851b762502051bdbe55713382c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:16.107Z",
+      "checked_at": "2026-11-30T21:52:16.080Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/secrets-hub-privilege-cloud/latest/en/getstarted/sh-terms/": {
-      "hash": "08a5db004d7151d31ce2488bb4a927fc7cce04d317f25c9c618044f97c4c1b55",
+      "hash": "5d5f416833999dd993cc4061d5b1e48c35795dd8bbe34b6d40cb0b21659918cd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:17.108Z",
+      "checked_at": "2026-11-30T21:52:17.082Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/identity/latest/en/content/coreservices/usersroles/password-requirements.htm": {
-      "hash": "df0e1aefa7b7e2865cf810284b6d7d538e6ada32e38b146d0e845ac8b6c32457",
+      "hash": "486f8df62cc73c5e7468495d1f674d3e9656d831e1361b122cc94d7a4651a536",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:18.108Z",
+      "checked_at": "2026-11-30T21:52:18.082Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cyberark.com/identity/latest/en/content/developer/user-management/create-manage-cd-users.htm": {
-      "hash": "c7e56fd450660bb062286d8dc87febd14f4b11a324bfe854cd587f921f0410dc",
+      "hash": "df8fa4330302df3eba6ea3c55b547c7686a134bfcfbb7f45b07f30484abb919e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:47:19.109Z",
+      "checked_at": "2026-11-30T21:52:19.082Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -110,7 +110,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

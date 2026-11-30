@@ -1,116 +1,116 @@
 {
   "card": "p0-security",
-  "updated_at": "2026-11-23T20:59:38.544Z",
+  "updated_at": "2026-11-30T22:04:35.108Z",
   "urls": {
     "https://docs.p0.dev/p0-api/authenticating-with-the-p0-api": {
-      "hash": "8e20f053d25e92a66a9d48f078ce711e07ad7b1548a72563b015fce937f27cd6",
+      "hash": "056b0c15fa84c0f4bcff4b973ae742935bf8a83dc781620f81686388c224103a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:53:06.378Z",
+      "checked_at": "2026-11-30T21:58:03.605Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
     "https://docs.p0.dev/integrations/resource-integrations/ssh/self-hosted": {
-      "hash": "61cc75a436b32b77ab33a07adf71b27052ce7b84ce22b3650e361c3e18739554",
+      "hash": "9893b5c8e68f6ab22acb3c8a6819be8916c2cd29ee151bbb712a739351458226",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:53:07.377Z",
+      "checked_at": "2026-11-30T21:58:04.605Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.p0.dev/integrations/resource-integrations/aws/installation-methods": {
-      "hash": "4f1a263322e1dbcfe2c6bc0acfd1f0abf9c8dec770ef91b7eaa3b6d176127bc8",
+      "hash": "3104288283fdae02f7e7ae7cbc9220dea1c579ab7e13444d3a0d079bffd77bb9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:53:08.377Z",
+      "checked_at": "2026-11-30T21:58:05.614Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.p0.dev/integrations/resource-integrations/google-cloud": {
-      "hash": "852ece46a3aa5924666002a1459a582eade69c189ace2177a2428bbb7d9eb5d9",
+      "hash": "36704ae34b121a1a3e29187627009a18ea6133402937f41cd540dbcb3d0cb9f8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:53:09.377Z",
+      "checked_at": "2026-11-30T21:58:06.614Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.p0.dev/integrations/resource-integrations/microsoft-azure/azure-app-registration": {
-      "hash": "0dce28b50fdd1c9b845ee2b990753287c81581ebc56c083dab4b6ff447651644",
+      "hash": "e43ec245c339ac4444ae1d952379f59b860ea8570c973d01682af6163486340c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:53:10.378Z",
+      "checked_at": "2026-11-30T21:58:07.615Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.p0.dev/integrations/directory-integrations/okta": {
-      "hash": "8eda0a3983da44498aec9e8e83b6f13d3c351c47e4f818ece309a4c02aa6b5cc",
+      "hash": "6cb31529756b4383e8bb1861ec030cdb8b3a963b3d2507825ded0c900397e699",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:53:11.379Z",
+      "checked_at": "2026-11-30T21:58:08.615Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.p0.dev/integrations/directory-integrations/google-workspace": {
-      "hash": "d77986504b576b9429b99deb0c991fb183886ef4d679de41c12f8dec94a20905",
+      "hash": "6a18aea51b946d233c4392a32953505da0c7428e8120488e74d65b7f8e9de215",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:53:12.379Z",
+      "checked_at": "2026-11-30T21:58:09.615Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.p0.dev/integrations/directory-integrations/microsoft-entra-id-legacy": {
-      "hash": "7f47ecf2b25ebd4da32f76b2dc2aecaf49f20a59fc49983b0e6d3779834b1007",
+      "hash": "24ce9b8e356dc057a6836b8408a73ac3e5da2f97b6c519d41ecf8646deae0baa",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:53:13.379Z",
+      "checked_at": "2026-11-30T21:58:10.614Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.p0.dev/integrations/resource-integrations/github": {
-      "hash": "2b379d2f64d8252742054fb3fc5396d6acb692acd7f7e3c83a6c81d36931eb1e",
+      "hash": "3a5c630b2a44858ff7ca0eb8dfd985eaac2aab822d10c07e5b0ae6f7c9b15f33",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:53:14.380Z",
+      "checked_at": "2026-11-30T21:58:11.615Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.p0.dev/integrations/resource-integrations/kubernetes": {
-      "hash": "bbcacd13a9215460f24b8c36c9cf4f9b81b7cc68afe9eb363f808fd75b9bc21e",
+      "hash": "65cca4f5bc932831ce05bfaa8eb5f2c11725bcafc5b74e73e0f50b8e8597d6a2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:53:15.380Z",
+      "checked_at": "2026-11-30T21:58:12.615Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.p0.dev/integrations/resource-integrations/cloudflare": {
-      "hash": "6242db61f41683b4d86a697d2af95ef353fe2756078b8394a6aa6259a7ef5470",
+      "hash": "53ea27b6c488e7e6a44a9d3957d446ae215301e4136c4f34cd986bd661034740",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:53:16.381Z",
+      "checked_at": "2026-11-30T21:58:13.615Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.p0.dev/integrations/resource-integrations/tailscale": {
-      "hash": "4bdf2c31fc12d138dc436ac560a335ddfbc171e98ffbb1b6e229808a13034be4",
+      "hash": "acacdddbf715dd3e7bb56cc9bbbc41cc5ac79db6c45c3ce69c7a1edc7e4ec1e4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:53:17.381Z",
+      "checked_at": "2026-11-30T21:58:14.615Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.p0.dev/integrations/siem-integrations/datadog-setup": {
-      "hash": "3fd24971bb43f08f04b80e2184427066916769ba6472b91c63bf923c1a23f7aa",
+      "hash": "45ea98cc914580f57cfd089ba38cf64273d61747c5eeee4ca3f376a9c527513a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:53:18.381Z",
+      "checked_at": "2026-11-30T21:58:15.615Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.p0.dev/p0-management/management-api/api-key-management-api": {
-      "hash": "a666ffc2582e13ac2928ccf56f455970a921edc09a03c33da89b71990c768e68",
+      "hash": "5c5732f42c853c18a74cd91dee16a70e7b8b80754096f6f627b9ba2c88d3c441",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:53:19.382Z",
+      "checked_at": "2026-11-30T21:58:16.616Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -118,7 +118,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

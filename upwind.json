@@ -1,24 +1,27 @@
 {
   "card": "upwind",
-  "updated_at": "2026-11-23T20:59:49.700Z",
+  "updated_at": "2026-11-30T22:04:42.415Z",
   "urls": {
     "https://docs.upwind.io/assets/js/37ee0c64.73dd6e78.js": {
       "hash": "8bac64cb8d1d444d8e541372a232d00566ef210d021c4af37282cd7c148b4dbb",
       "status": 200,
       "ok": false,
       "failure": "empty",
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_ok_at": "2026-11-16T19:15:41.942Z",
-      "checked_at": "2026-11-23T20:57:54.721Z",
+      "checked_at": "2026-11-30T22:02:54.119Z",
       "quotes_found": 0,
       "quotes_total": 2
     },
     "https://docs.upwind.io/assets/js/e5ce9b41.3a14bd02.js": {
       "hash": "e3d043afb06ac92fdd34cb53da3be2b8a12acb5badde507bdd57846fbe9e9a09",
       "status": 200,
-      "ok": true,
-      "checked_at": "2026-11-23T20:57:55.720Z",
-      "quotes_found": 1,
+      "ok": false,
+      "failure": "empty",
+      "fail_streak": 1,
+      "last_ok_at": "2026-11-23T20:57:55.720Z",
+      "checked_at": "2026-11-30T22:02:55.120Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.upwind.io/assets/js/e16b00bb.8647a8f4.js": {
@@ -26,9 +29,9 @@
       "status": 200,
       "ok": false,
       "failure": "empty",
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_ok_at": "2026-11-16T19:15:43.943Z",
-      "checked_at": "2026-11-23T20:57:56.721Z",
+      "checked_at": "2026-11-30T22:02:56.120Z",
       "quotes_found": 0,
       "quotes_total": 8
     },
@@ -36,7 +39,7 @@
       "hash": "8f58387088b0af572fced500adc41c1951cec9cb9f5598c3878735f522f3f997",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:57:57.721Z",
+      "checked_at": "2026-11-30T22:02:57.122Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -44,23 +47,26 @@
       "hash": "baf7fdbf84a7139cfe843fd3162982d3342ee581b1741e60c4763e39713471b4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:57:58.721Z",
+      "checked_at": "2026-11-30T22:02:58.123Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.upwind.io/assets/js/cd2363d5.863607b8.js": {
       "hash": "121aca8c90c816dd217a0337f527ee0fc2a2171962121c6662957162411c3bcc",
       "status": 200,
-      "ok": true,
-      "checked_at": "2026-11-23T20:57:59.721Z",
-      "quotes_found": 1,
+      "ok": false,
+      "failure": "empty",
+      "fail_streak": 1,
+      "last_ok_at": "2026-11-23T20:57:59.721Z",
+      "checked_at": "2026-11-30T22:02:59.123Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.upwind.io/assets/js/df0d6700.bb802ac8.js": {
       "hash": "82abb59e6689ecc1d880e009b824a71664be34482b58183c5786f9e126d57787",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:00.721Z",
+      "checked_at": "2026-11-30T22:03:00.124Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -68,7 +74,7 @@
       "hash": "6a09425052f75adb42efbe61f5356e0092ab41d947d90f41fa9e5bb5a0ef2f82",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:01.721Z",
+      "checked_at": "2026-11-30T22:03:01.125Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -76,7 +82,7 @@
       "hash": "23122b70fb4eeba20f777dece8f7993e45347f76abf6f509a9282a178c9ec0ec",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:02.722Z",
+      "checked_at": "2026-11-30T22:03:02.126Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -84,7 +90,7 @@
       "hash": "866e2d874ddc57636c76e5d40328a9ed21ce1fbda9a9288fc65c2c9158fa2a87",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:03.722Z",
+      "checked_at": "2026-11-30T22:03:03.126Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -92,7 +98,7 @@
       "hash": "300a3f760c976c32349c50745e31be8b76af5c97b64228ea21c2ea74f083b56e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:04.722Z",
+      "checked_at": "2026-11-30T22:03:04.126Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -100,23 +106,26 @@
       "hash": "f11dc2c92b87f7bfb3fe242ac59fa268405e33b925b7ba05ceef934a590afae2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:05.723Z",
+      "checked_at": "2026-11-30T22:03:05.127Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.upwind.io/assets/js/3e5bd4bb.add0e5d2.js": {
       "hash": "8f3668844b8e01f2ad7958982e266db0d75acb94a614d01bc8230d591d92eaaf",
       "status": 200,
-      "ok": true,
-      "checked_at": "2026-11-23T20:58:06.723Z",
-      "quotes_found": 2,
+      "ok": false,
+      "failure": "empty",
+      "fail_streak": 1,
+      "last_ok_at": "2026-11-23T20:58:06.723Z",
+      "checked_at": "2026-11-30T22:03:06.126Z",
+      "quotes_found": 0,
       "quotes_total": 2
     },
     "https://docs.upwind.io/assets/js/5f8f7541.bb055354.js": {
       "hash": "fb866b74e75f36811e5305d0b76e97eaba91a74ef91f012334b3e86fed30dfaa",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:07.724Z",
+      "checked_at": "2026-11-30T22:03:07.127Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -124,7 +133,7 @@
       "hash": "160f086356636a4bffd611a9baf7750ba026582ae5a56ab6b66e80ac55e4a27a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:08.724Z",
+      "checked_at": "2026-11-30T22:03:08.127Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -132,7 +141,7 @@
       "hash": "d7d324455cae460a6cdc2e77b844fdfe9b6d4e66f5a99e6641cc91477fe5c6b7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:09.725Z",
+      "checked_at": "2026-11-30T22:03:09.128Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -141,9 +150,9 @@
       "status": 200,
       "ok": false,
       "failure": "empty",
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_ok_at": "2026-11-16T19:15:57.946Z",
-      "checked_at": "2026-11-23T20:58:10.725Z",
+      "checked_at": "2026-11-30T22:03:10.129Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -151,7 +160,7 @@
       "hash": "257c37cbcfa961b41b6a1d6759c2a9719ff3985c4caa947cec08bad89d269afa",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:11.725Z",
+      "checked_at": "2026-11-30T22:03:11.130Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -159,7 +168,7 @@
       "hash": "35a57474b084b34fbf8126283121324c90b1a47d645cea059b87fef48b529e3a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:12.726Z",
+      "checked_at": "2026-11-30T22:03:12.131Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -167,14 +176,15 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "865da6aa07b46fdfcaecf5bcede9ebc91f1fb66d332a2601c6f91265d128f264",
-    "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "fingerprint": "e3c4f75f5d99852f3e85232bccac7a94264d18a8d7e8077be24ed35a139eec32",
+    "outcome": "refresh",
+    "at": "2026-11-30T21:48:17.037Z",
+    "url": "https://github.com/wiftax/wiftax/pull/94"
   }
 }

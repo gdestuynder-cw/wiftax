@@ -1,14 +1,14 @@
 {
   "card": "coupa-core-platform",
-  "updated_at": "2026-11-23T20:59:29.761Z",
+  "updated_at": "2026-11-30T22:04:29.244Z",
   "urls": {
     "https://docs.coupa.com/en/developer-documentation/the-coupa-core-api/oauth-2.0-and-oidc/openid-connect-clients": {
       "hash": null,
       "status": 200,
       "ok": false,
       "failure": "empty",
-      "fail_streak": 1,
-      "checked_at": "2026-11-23T20:46:23.169Z",
+      "fail_streak": 2,
+      "checked_at": "2026-11-30T21:51:23.098Z",
       "quotes_found": 0,
       "quotes_total": 4
     },
@@ -17,8 +17,8 @@
       "status": 200,
       "ok": false,
       "failure": "empty",
-      "fail_streak": 1,
-      "checked_at": "2026-11-23T20:46:24.169Z",
+      "fail_streak": 2,
+      "checked_at": "2026-11-30T21:51:24.099Z",
       "quotes_found": 0,
       "quotes_total": 3
     },
@@ -27,8 +27,8 @@
       "status": 200,
       "ok": false,
       "failure": "empty",
-      "fail_streak": 1,
-      "checked_at": "2026-11-23T20:46:25.169Z",
+      "fail_streak": 2,
+      "checked_at": "2026-11-30T21:51:25.099Z",
       "quotes_found": 0,
       "quotes_total": 3
     },
@@ -37,8 +37,8 @@
       "status": 200,
       "ok": false,
       "failure": "empty",
-      "fail_streak": 1,
-      "checked_at": "2026-11-23T20:46:26.168Z",
+      "fail_streak": 2,
+      "checked_at": "2026-11-30T21:51:26.099Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "802033afbeb17bf59a0d044f8e2ec0f4497490152532fdaa35a9babaff788037",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:46:25.448Z",
+      "checked_at": "2026-11-30T21:51:25.535Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -54,7 +54,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

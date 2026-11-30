@@ -1,12 +1,12 @@
 {
   "card": "snowflake",
-  "updated_at": "2026-11-23T20:59:49.253Z",
+  "updated_at": "2026-11-30T22:04:42.119Z",
   "urls": {
     "https://docs.snowflake.com/en/user-guide/workload-identity-federation": {
       "hash": "8a7aef0931bce48b0189fcab96da10f30cdda0da4b17db31e05147486b4fc2a0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:55:25.279Z",
+      "checked_at": "2026-11-30T22:00:24.700Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -14,7 +14,7 @@
       "hash": "77bcda52a891a5c6067e60734b9c3b414ff26450c98f3255192d3864dca8f08b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:55:26.319Z",
+      "checked_at": "2026-11-30T22:00:25.700Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "d94cb22d4359172c3942f3b95b25723cab970018e4ff9cbaac3150083005514b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:55:27.320Z",
+      "checked_at": "2026-11-30T22:00:26.701Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "4f08777a9e73031b0b21eb2f700b7f3cb9cc0dcdc4b64c1c982a27cd174c368d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:55:28.319Z",
+      "checked_at": "2026-11-30T22:00:27.701Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,15 +38,15 @@
       "hash": "46bbc20bb7b9aa8504574890072829facf7975d7d68e0b623cdbc2a5002eec62",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:55:29.320Z",
+      "checked_at": "2026-11-30T22:00:28.701Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.snowflake.com/en/user-guide/key-pair-auth": {
-      "hash": "c8722b7bb70f0aa9feba0ed5dc1d5fb7c4ce6899df7311607a39a48b9aa7432e",
+      "hash": "0ebaaf39626becc0be9bcc4306ad29a40f2d588882421a161fc9c59854346352",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:55:30.320Z",
+      "checked_at": "2026-11-30T22:00:29.701Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,15 +54,15 @@
       "hash": "ffcca4411a3f56a81a2ae73512838005181250bf0b0ecc7c5201dc5c0c2c63ae",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:55:31.321Z",
+      "checked_at": "2026-11-30T22:00:30.702Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snowflake.com/en/sql-reference/account-usage/login_history": {
-      "hash": "51d2f71be25bd00b7a7f502bba1b64417258c9d60c9528899f8b6e3cf5475728",
+      "hash": "653c967d97d84bc918cf28d34f8984cb72c5a3b5e278dc8f5aef96b542109403",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:55:32.322Z",
+      "checked_at": "2026-11-30T22:00:31.703Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

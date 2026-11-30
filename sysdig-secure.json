@@ -1,44 +1,44 @@
 {
   "card": "sysdig-secure",
-  "updated_at": "2026-11-23T20:59:49.497Z",
+  "updated_at": "2026-11-30T22:04:42.281Z",
   "urls": {
     "https://docs.sysdig.com/en/developer-tools/sysdig-api/": {
-      "hash": "9b604d4b3ffa1e45e82c64c95cdb469b3a97fc4f3d215f8d01571a30b735e8b1",
+      "hash": "623213ff03726e195bcaee194c0f1b11f69485a0ea1bcd1ed93cdc97bdc2e2a7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:25.950Z",
+      "checked_at": "2026-11-30T22:01:24.912Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.sysdig.com/en/administration/retrieve-the-sysdig-api-token/": {
-      "hash": "6ff7db64cab7ca9313f1c56b0bd55c5f4d7537d08b22f8aff249d65c6a6873c4",
+      "hash": "fd24305375cbdf4c604a81c26f6ecda2d318479a38b062945202a0623c4f3699",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:26.950Z",
+      "checked_at": "2026-11-30T22:01:25.913Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.sysdig.com/en/developer-tools/managing-access-keys/": {
-      "hash": "9f3f768c4d1da4cb5b3c0783495dc29f15dbafb93b7059545ce4c7f58b3faa7e",
+      "hash": "65fbb8035ea146b69ddd92e9f78a5373b205cff61326b7cbf8639cb1cf49c3dc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:27.950Z",
+      "checked_at": "2026-11-30T22:01:26.913Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.sysdig.com/en/administration/teams-administration/": {
-      "hash": "7ca18dea3c90bb0bcb9937db28436ff53dad263a0fa83dce2e6d29a0b9e0dd49",
+      "hash": "d85738523b1fa17608de464b537b8b9290e64b6e610d9a7aac79c9c59f418373",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:28.951Z",
+      "checked_at": "2026-11-30T22:01:27.914Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.sysdig.com/en/sysdig-secure/github-action-integration/": {
-      "hash": "cf877b199e55d1e66e760675e22be7a5526f257e82c674826251943c935b4bec",
+      "hash": "99676d473c009beb8da884fbef0d0d80f664261d028f62f8242482be8bbf398a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:29.951Z",
+      "checked_at": "2026-11-30T22:01:28.914Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,15 +46,15 @@
       "hash": "9dd15d5e228942e65e1cc2061810b3a699a4f170d9c3a8a21195cc867525e1dd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:28.276Z",
+      "checked_at": "2026-11-30T22:01:27.167Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.sysdig.com/en/sysdig-secure/connect-aws/": {
-      "hash": "2d9d6afec47711a1823ab808ae9e8ba4e8669c09fb5c90971faec1301e61fb92",
+      "hash": "3f536f7b8628341a968d2c056fdf13c7e0af7307c55cf002036df014e9f4a7a3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:30.952Z",
+      "checked_at": "2026-11-30T22:01:29.913Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "377a44e79d30efc2c39a688d16f593a7ae54c671f77e9815b632fd36edfc544d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:29.276Z",
+      "checked_at": "2026-11-30T22:01:28.175Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,23 +70,23 @@
       "hash": "6c7effd30ab9f61c4d948ee8fe7c2874d59f8e62ff2637587d03314ffe459393",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:30.280Z",
+      "checked_at": "2026-11-30T22:01:29.205Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.sysdig.com/en/sysdig-secure/azure-permissions-and-resources/": {
-      "hash": "28be5dfd551268a6161f532e0b0d8e68cf1296c31fa6708a894d05c5990f5f5d",
+      "hash": "3174d5bf2246ec6d76bdd568a5009a5655c52b502ca17f5b252923905f68e369",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:31.952Z",
+      "checked_at": "2026-11-30T22:01:30.913Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.sysdig.com/en/sysdig-secure/gcp-permissions-and-resources/": {
-      "hash": "b2a582d1a5ad0b6bd4d5459f29d59eddb43f2fb3a071140cb92114b4ba040cc8",
+      "hash": "bc3c9ddf426f24e04042d5eee6a2b26c7bf302ea7a868b6e3cc1fd2ed8fa7d9b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:32.952Z",
+      "checked_at": "2026-11-30T22:01:31.914Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -94,47 +94,47 @@
       "hash": "09b2cbfe2db5754133258b0127a9aec6d498151d6f27d4e81d4e282a0ba5a145",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:31.308Z",
+      "checked_at": "2026-11-30T22:01:30.205Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.sysdig.com/en/sysdig-secure/vm-registry/": {
-      "hash": "006c523225c187b4ac16878af13b2f3e1d6475c4d9abf2163b445fd81f756e1b",
+      "hash": "c2ba8899de6d83cf15356371967243344bd5a61b3619a8cd7b50053ee9896e55",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:33.952Z",
+      "checked_at": "2026-11-30T22:01:32.914Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.sysdig.com/en/sysdig-secure/integrations-okta/": {
-      "hash": "92ce69e131780a3ea9bceada717ee9d222f84fc21ab22295e5e0e10ff4d6b8c9",
+      "hash": "6af4de7c41369d072709e5189291ec640667946d69f9889e37b7d2cfc0ec71ea",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:34.953Z",
+      "checked_at": "2026-11-30T22:01:33.915Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.sysdig.com/en/sysdig-secure/integrations-jira-ticketing/": {
-      "hash": "d16ea81495a7ed60570b2847f8e059fce314c227d0dfe5132722dfd8ed5d3478",
+      "hash": "2493a842829e834d152f43d22baf08468fbd03f7b687148fa61c6b3fc33f266e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:35.954Z",
+      "checked_at": "2026-11-30T22:01:34.915Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.sysdig.com/en/sysdig-secure/aws-elastic-container-registry/": {
-      "hash": "8a2f774be06749c0beabfc759fb3f155b8c1a70ac821bf4ccb91c802f0969134",
+      "hash": "2d7bf110f3f982cf350a3dc304e850032999d9258496581914df4457bb946584",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:36.954Z",
+      "checked_at": "2026-11-30T22:01:35.915Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.sysdig.com/en/sysdig-secure/google-registry/": {
-      "hash": "8cbfb0fd6b57cfe710e177cc503aa511dd64c4da74fc097dbbc241d25145ebb3",
+      "hash": "cd10bca660ba9c643caf5ac940b6e28b5fe97eaa021008e7fd82bd128cebdb3c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:37.954Z",
+      "checked_at": "2026-11-30T22:01:36.915Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -142,7 +142,7 @@
       "hash": "00b1ded749e1248d712c83fdd62dcd3251b381fb30dfb899c0f7905d7f9f4a11",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:32.309Z",
+      "checked_at": "2026-11-30T22:01:31.205Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -150,15 +150,15 @@
       "hash": "b555cfc6c65fbee288263874d3f61cca50032d1bb2e37a324278144fc4262b8b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:33.309Z",
+      "checked_at": "2026-11-30T22:01:32.208Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.sysdig.com/en/developer-tools/global-service-accounts/": {
-      "hash": "b1842484d38b792020d7e13d5d6c6b573207d22899c1cd99a6098960f166f0c0",
+      "hash": "b14583b3edfe288d13d93bbf72c2732fad1cea3be7ccb4bb86c4efb5f559ecef",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:38.955Z",
+      "checked_at": "2026-11-30T22:01:37.915Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -166,7 +166,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

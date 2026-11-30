@@ -1,20 +1,20 @@
 {
   "card": "vultr-object-storage",
-  "updated_at": "2026-11-23T20:59:49.823Z",
+  "updated_at": "2026-11-30T22:04:42.494Z",
   "urls": {
     "https://docs.vultr.com/products/storage/object-storage/management/manage-credentials.md": {
-      "hash": "b3246651ea9c4acb40e38557785514b4ba3a8ec32f73625496c9a812fd7b6e6b",
+      "hash": "b18a8678ed0ac1ba487e013d64b3f1280648f6dac32e8d3872731477c12e25ed",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:45.176Z",
+      "checked_at": "2026-11-30T22:03:45.176Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.vultr.com/products/storage/object-storage/faq.md": {
-      "hash": "62b706302ae805400966b31b4a1ccf1aef896cde544d47b366092a1eed2572b1",
+      "hash": "528bd88c9bf6e715c96070fef77f675ec6c1c5d9b8133e144dc5111ae6ee406b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:46.178Z",
+      "checked_at": "2026-11-30T22:03:46.177Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -23,24 +23,24 @@
       "status": 403,
       "ok": false,
       "failure": "blocked",
-      "fail_streak": 4,
-      "checked_at": "2026-11-23T20:58:30.043Z",
+      "fail_streak": 5,
+      "checked_at": "2026-11-30T22:03:30.116Z",
       "quotes_found": 0,
       "quotes_total": 4
     },
     "https://docs.vultr.com/platform/iam/policies/iam-policy-actions-map/storage-actions.md": {
-      "hash": "484bd3ee071c8bdb2c6b462aa6047cb6020c019388d915026a1b27965997d69f",
+      "hash": "61cb683806980c47c5608082ae0e1d15019646d4f0c2f1296e8e793651278e27",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:47.178Z",
+      "checked_at": "2026-11-30T22:03:47.179Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.vultr.com/how-to-migrate-amazon-s3-storage-to-vultr-object-storage.md": {
-      "hash": "2aa2417d79ff9a1aadb1ba86bdca1f7c3020f021c43581a5ff6947a9b91a68f5",
+      "hash": "8df8b417c905bbf4836ef269deccb79b1dd43e9efc23b5f89614d9c902df57a6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:48.179Z",
+      "checked_at": "2026-11-30T22:03:48.178Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -48,7 +48,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

@@ -1,52 +1,52 @@
 {
   "card": "temporal",
-  "updated_at": "2026-11-23T20:59:49.556Z",
+  "updated_at": "2026-11-30T22:04:42.319Z",
   "urls": {
     "https://docs.temporal.io/cloud/api-keys": {
-      "hash": "51ba2e53319c0c641fb22105890c0de380d93d845ed5d2f48689d478784d8d26",
+      "hash": "854a8540c7f11ce2177c9c67e331372f9a4d5d4642a9043e04bc02acd149a9c7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:44.373Z",
+      "checked_at": "2026-11-30T22:01:43.470Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
     "https://docs.temporal.io/cloud/manage-access/service-accounts": {
-      "hash": "65eeacc62b3b994742212c25158a17a568e76432083a485ca9974ebd88ed88da",
+      "hash": "2bfed10584dc07125c63835d1694544bf85b65b6af9244476ee085e6f82abae1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:45.374Z",
+      "checked_at": "2026-11-30T22:01:44.470Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.temporal.io/cloud/connectivity": {
-      "hash": "51f00f39c71daac2f11ba8157d637fd375b81279f7222f3c92104678ff69dfb6",
+      "hash": "ade7d84cac1741c1c73f085fda468a1899f04dcee649a45d415584702cd6737f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:46.374Z",
+      "checked_at": "2026-11-30T22:01:45.470Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.temporal.io/ops": {
-      "hash": "024bbbd3c58c864729116afeaa3585394596e324b13e3926c5847418b53e0b10",
+      "hash": "eb03fae834732f2dfc791390a34e8b20de0a98ddba2cf02ff787661398522b3e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:47.374Z",
+      "checked_at": "2026-11-30T22:01:46.471Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.temporal.io/cloud/certificates": {
-      "hash": "1ad642f0fba12becd20844947abd55d0fed6f88ee7552ac1c3fbdf1a173b3a60",
+      "hash": "25e047abaf1d6fef1319e0b90fe20a7a071ba406ff58e56d85562e59e6dc3fa9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:48.375Z",
+      "checked_at": "2026-11-30T22:01:47.470Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.temporal.io/self-hosted-guide/security": {
-      "hash": "9474bbc5003d11c7ee4350b826195929c95af425e5113fa38529125cba749a3b",
+      "hash": "5bc8661a7be84c2588f706a9db9bbdafe54131afd98318816c56351dff771662",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:49.375Z",
+      "checked_at": "2026-11-30T22:01:48.472Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -54,71 +54,71 @@
       "hash": "99e4019e20bf4309b08bd9bf1c0f4de327df2ce6f28a90ac0f8a81b8cc75e72f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:47.358Z",
+      "checked_at": "2026-11-30T22:01:46.474Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.temporal.io/cloud/export/aws-export-s3": {
-      "hash": "4b71e65be033a73a75d5e082074bba0da36598f884f4f073a51e104c8853d7cf",
+      "hash": "f891cb7bcabea1f149500119ca9a9c6087c1f330a98f39fcfe7b118cfcc1c1c4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:50.375Z",
+      "checked_at": "2026-11-30T22:01:49.472Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.temporal.io/cloud/export/gcp-export-gcs": {
-      "hash": "d82058b92858b77abfb726ef558d9c70765f3322e75db351fc3d7187e4b3a89c",
+      "hash": "52e28991db666339856a4b83917c5f5b2cac3058e51d5cbaeb13e4fde2da1aec",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:51.376Z",
+      "checked_at": "2026-11-30T22:01:50.473Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.temporal.io/cloud/audit-logs-aws": {
-      "hash": "7d955b79925e7ac0a6b2bf8143a70d498f6a7c7b2d4240f008afb27c20929eec",
+      "hash": "e1a99d97e5bd1824f3c7273c2cfaa2e636353c51cb68c517e51fc656790885cf",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:52.376Z",
+      "checked_at": "2026-11-30T22:01:51.473Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.temporal.io/cloud/audit-logs-gcp": {
-      "hash": "02164247285a7d0c33e1aa3a8bdb697271ccdc33f1be5ce357356b95ea3b1e59",
+      "hash": "76991cafca517726e793950817ef94fc80914e09ea7f75acb05f39b111cef4d0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:53.377Z",
+      "checked_at": "2026-11-30T22:01:52.473Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.temporal.io/production-deployment/worker-deployments/serverless-workers/aws-lambda": {
-      "hash": "19f71d61aa591a8b319f747d6c1b250348f22e9536b768890ee2000ee5beb471",
+      "hash": "e0e61abc16a74432358384f0ce4e87cf9541b2050b300d8ca455372783895c8c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:54.377Z",
+      "checked_at": "2026-11-30T22:01:53.473Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.temporal.io/production-deployment/worker-deployments/serverless-workers/cloud-run": {
-      "hash": "1b07cdd3b966089df12e807913d350522de96090424cb89a661abe610bbd55b0",
+      "hash": "e5a828bab81883fa38d0a0572119dba44865ec57885cb9e8d5057a7cd72c2d69",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:55.378Z",
+      "checked_at": "2026-11-30T22:01:54.474Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.temporal.io/production-deployment/worker-deployments/serverless-workers/aws-lambda/self-hosted-setup": {
-      "hash": "4009cbb2248cb8f9b5911c60ac66b07b9d55fe7665f5ff8e06976771b08aed68",
+      "hash": "9050ad4cc86807cbdbe4a3e31ebef9f72041cd2f1c690fdfe8ce41a5d541b632",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:56.378Z",
+      "checked_at": "2026-11-30T22:01:55.473Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.temporal.io/production-deployment/worker-deployments/serverless-workers/cloud-run/self-hosted-setup": {
-      "hash": "d764cea3e0346fd50361087ea70e1c21ef7af22f0bed2411d267957124b1f9eb",
+      "hash": "8093dbb688f9b728e52acfe2f6c35bb6dd50e993090e3b9e0fd2e8bde4428853",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:57.380Z",
+      "checked_at": "2026-11-30T22:01:56.474Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -126,7 +126,7 @@
       "hash": "1d20ff2a4e00ddc6bfc62afdb8a5f9e7ccb9c0b9553a08d7b97e764017a64415",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:51.346Z",
+      "checked_at": "2026-11-30T22:01:50.506Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -134,7 +134,7 @@
       "hash": "2dc70dbe3f7434ceb5dc8ba4c64f8305f0491703c4a090022a672b8fa97bf842",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:52.346Z",
+      "checked_at": "2026-11-30T22:01:51.507Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -142,7 +142,7 @@
       "hash": "6429050c4baf24c2b2689acbd8fa383672b6f4dd67f869275276fb66aea224f7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:56:53.347Z",
+      "checked_at": "2026-11-30T22:01:52.508Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -150,7 +150,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

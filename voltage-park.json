@@ -1,20 +1,20 @@
 {
   "card": "voltage-park",
-  "updated_at": "2026-11-23T20:59:49.810Z",
+  "updated_at": "2026-11-30T22:04:42.487Z",
   "urls": {
     "https://support.voltagepark.com/article/api": {
       "hash": "72de96727bc954e40b490e8d45fdc8f7739d2d455e2d6e88c6d4015f1d884f55",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:29.555Z",
+      "checked_at": "2026-11-30T22:03:29.692Z",
       "quotes_found": 8,
       "quotes_total": 8
     },
     "https://cloud-api.voltagepark.com/api/v1/openapi.json": {
-      "hash": "e13d0b913e9af700404cfd5cdf10f5591550541e6cf874c85e653926301df9ae",
+      "hash": "8012ccabe241949677987df8e1995f24ce893932a04f1bce4bbc95b8cc4ede0c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:26.993Z",
+      "checked_at": "2026-11-30T22:03:27.285Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -22,7 +22,7 @@
       "hash": "6989e9c7666ed2424f315b50d89833928ccd617ec1b5c5b45569d56ebf26a03d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:30.554Z",
+      "checked_at": "2026-11-30T22:03:30.692Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "04eaeadbfaebd766d6e9e361da3fb6ee10103ea6488f9cb87e051c609bdc42c9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:31.554Z",
+      "checked_at": "2026-11-30T22:03:31.691Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "892b594e79ae78dcd9719f94e694f9b2fa8d6245480acbd7096709680e54b662",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:58:32.555Z",
+      "checked_at": "2026-11-30T22:03:32.692Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

@@ -1,28 +1,28 @@
 {
   "card": "drata",
-  "updated_at": "2026-11-23T20:59:31.641Z",
+  "updated_at": "2026-11-30T22:04:30.377Z",
   "urls": {
     "https://help.drata.com/en/articles/13521519-set-up-oauth-for-the-drata-api": {
       "hash": "f50a25c15e68f211cb9138265c114e27b2120cf16feb350eb98f5a624859572d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:11.935Z",
+      "checked_at": "2026-11-30T21:53:12.491Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
     "https://developers.drata.com/page-data/openapi/reference/v2/overview/page-data.json": {
-      "hash": "f060443d76f936f7b5d5f0eb874a39eb0f8956cb8d205c191a23344aaddb764b",
+      "hash": "a38affc0e069ed0cb552823d6bb0daee4338ea3ffc555571fc3db0c15c4879b1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:12.412Z",
+      "checked_at": "2026-11-30T21:53:12.705Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://help.drata.com/en/articles/6695964-drata-public-api": {
-      "hash": "5dabea3352c5c183c45a3c626aec42894a6024f11052d256ead835ffcc893db8",
+      "hash": "6e1765df913dd6bbf61d854043927ddaae01335799051843d48460ebe6393a0c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:12.934Z",
+      "checked_at": "2026-11-30T21:53:13.491Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -30,15 +30,15 @@
       "hash": "1c6a149f747e0abf83cccfb12bcbb0c46dda764b618cf9ea064acd219ba0f03a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:13.413Z",
+      "checked_at": "2026-11-30T21:53:13.705Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.drata.com/en/articles/5048935-aws-integration-guide-infrastructure-user-access-review": {
-      "hash": "04f6b08f170dcc320de915d2acc7b22c74cac7b1e36e171a063c1b57108de63f",
+      "hash": "f855070675cd22d4ab5164dfd4501fab72a474d652243ea22fcc19e481f259a5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:13.935Z",
+      "checked_at": "2026-11-30T21:53:14.493Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -46,79 +46,79 @@
       "hash": "d7ab3faa5ff4c76945c36a3b2c399882fc85e679aeec4ca829d4eec2da2e6558",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:14.935Z",
+      "checked_at": "2026-11-30T21:53:15.493Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.drata.com/en/articles/4994112-gcp-integration-guide-manual": {
-      "hash": "6e91079e0b2722fde834b36abd3fea89a5cabf88102d988739535770bd3fdbfc",
+      "hash": "9c0aeda77f71c560a7dd94146b922fd2b17e5f4d689295d0947625fdbb05c658",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:15.935Z",
+      "checked_at": "2026-11-30T21:53:16.495Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.drata.com/en/articles/4663373-gcp-integration-guide-script-setup": {
-      "hash": "5685fd5dcbdfed08caaa1f93a12b8d947f1cec6c9963cfb20a06e317d82c906b",
+      "hash": "f4bcfc6640063f0c3ca23e94487688dd9d0688181b7fa177a6b67edf5e403e46",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:16.936Z",
+      "checked_at": "2026-11-30T21:53:17.495Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.drata.com/en/articles/5032404-azure-integration-guide": {
-      "hash": "4bd332e2c3670f803dc3b52e5bc9763f037725f6f9f8f9aa90cec76b4a061672",
+      "hash": "b6984f731b585a5deb42b497434a4af09f12272cbd762bc67042e2870cbfe413",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:17.937Z",
+      "checked_at": "2026-11-30T21:53:18.495Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://help.drata.com/en/articles/4663377-github-integration-guide": {
-      "hash": "b56bfff3d98a2becfc995aff37c54e9130cce3434342a2fab37c74ac1ae055ab",
+      "hash": "08106d51801d950251ea021efc74195e8051a60f2e1d94ab92be1941e9e67ea4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:18.938Z",
+      "checked_at": "2026-11-30T21:53:19.495Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.drata.com/en/articles/5188769-gitlab-integration-guide": {
-      "hash": "4999cd89214de248f0340bd2606260fb5501eb94b572faf29be4ab8aa1d1eebc",
+      "hash": "89325529832601659cfcfcd992e9659c3b01351da82484467dd1c9a9e3cc7133",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:19.938Z",
+      "checked_at": "2026-11-30T21:53:20.495Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.drata.com/en/articles/5608136-okta-integration-guide-identity-management-provider": {
-      "hash": "44560cb3df315d5b986ac22a0840dd77456a0be89d4495f8f9d33e8aee9debd5",
+      "hash": "d377167d2d7ce45e5f20f06eb049e54d996676218883fcdf197d79adc111ca1c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:20.938Z",
+      "checked_at": "2026-11-30T21:53:21.495Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.drata.com/en/articles/6994385-jumpcloud-idp-integration-guide": {
-      "hash": "c470e95c2bd5ffdfa2cd97d081ad9e500831aedf1427cc64aa53e13077d128d0",
+      "hash": "c69f2b6320737d79434d3ff06083a95c12573030958fd7ebc0ec9e7abbc1621d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:21.938Z",
+      "checked_at": "2026-11-30T21:53:22.495Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.drata.com/en/articles/5455086-cloudflare-integration-guide-infrastructure-and-uar": {
-      "hash": "0e4f91f12a48ada0f3caf219b18232a17fb3de4629bf4ec3ad5808fd699ba1ba",
+      "hash": "fd19ca4185431aa19cfd33d9e11fd3d6917956bbe896f7a50d38c109f2e1df77",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:22.938Z",
+      "checked_at": "2026-11-30T21:53:23.495Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.drata.com/en/articles/8987822-snowflake-integration-guide": {
-      "hash": "57eb6dc3a72310b455d731ccb55ddba14e409ee00e6f2b2ec57f858b3c8197fd",
+      "hash": "a70f785473905201dc0296cdf21e60672ba12304bdd0457a05f539ada2b4ec30",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:23.938Z",
+      "checked_at": "2026-11-30T21:53:24.496Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -126,7 +126,7 @@
       "hash": "56b1a27be4b9eaaa0f9b283ed70c162b8aa9f227981adc70033a292fa6f85a99",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:48:18.013Z",
+      "checked_at": "2026-11-30T21:53:18.633Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -134,7 +134,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

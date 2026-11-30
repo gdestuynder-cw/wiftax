@@ -1,68 +1,68 @@
 {
   "card": "kisi",
-  "updated_at": "2026-11-23T20:59:35.468Z",
+  "updated_at": "2026-11-30T22:04:33.102Z",
   "urls": {
     "https://docs.kisi.io/platform/integrate_kisi/getting_started/generate_api_keys": {
-      "hash": "b5729372c716192afa82c8471c673f0d868019cac095d0d8c37515802d9d3823",
+      "hash": "d578d444068307ca1efdc5ce5526ff7b574413340655aa42bfe824fd2ef76677",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:10.780Z",
+      "checked_at": "2026-11-30T21:56:10.492Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://api.kisi.io/openapi/apps.yaml": {
-      "hash": "363beb3c8bad190da94b156942a054b7b6c71079bf4b881b93e96a395c945c32",
+      "hash": "dd0288ca7e954e0e12d03eb914b2c530647dc38ad29e0465942c0b0684135216",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:10.848Z",
+      "checked_at": "2026-11-30T21:56:10.626Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
     "https://docs.kisi.io/marketplace/directories/google_workspace_directory": {
-      "hash": "77b7e86352050a1ce198740df9da43fab2692f1e3a18411f3f989af2c59b658f",
+      "hash": "154e636db7ada30ed647f301d1df44d558ef4c17ea1658582ee9bbf5d1ef1815",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:11.779Z",
+      "checked_at": "2026-11-30T21:56:11.492Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.kisi.io/marketplace/directories/microsoft_entra_id": {
-      "hash": "81827518096a6c37f5b46fae10ad77d14391a047b675596a65f837bfaa8a247c",
+      "hash": "232b6b92134b05634f9de742935581459e41b128b41d785a6903851f7d097d5a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:12.780Z",
+      "checked_at": "2026-11-30T21:56:12.492Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.kisi.io/marketplace/video_security/cisco_meraki": {
-      "hash": "80e0e388cf919cd8500aecfe36387742bb03dc815c44f4d25b1007129f37d49b",
+      "hash": "6b86267ec3e631cf374ac08a652676353773d647d26066074d405da7cb105568",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:13.780Z",
+      "checked_at": "2026-11-30T21:56:13.492Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.kisi.io/marketplace/directories/jumpcloud": {
-      "hash": "f8f4469befae8da0a9df7a356e9823af287bf25242fa6caf96b5b114334970ee",
+      "hash": "576a3f3c17b7b0887a0ff03f1851354a012159dc8da633db3e97c1cca7a18832",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:14.781Z",
+      "checked_at": "2026-11-30T21:56:14.493Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.kisi.io/marketplace/data_analytics/splunk": {
-      "hash": "595fef74b41b65bb46aa966076b3b929c0fbb65d2aee1e9d0b5fe12e72d574af",
+      "hash": "6a3a42195e21a9033389197da2d8a443e7212f826a41d6ad91c6d156d122c0d1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:15.781Z",
+      "checked_at": "2026-11-30T21:56:15.494Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.kisi.io/platform/apis/get_started/setup_kisi_account": {
-      "hash": "99fdbf932d3d8662da8b91a18a8c1ed3e484b0d854e60c1ce5855ad898c95791",
+      "hash": "04476fa7192ceb7ac9bab910c2be95dfc7ff7a73642852522fb0e36ce157848b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:51:16.818Z",
+      "checked_at": "2026-11-30T21:56:16.494Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

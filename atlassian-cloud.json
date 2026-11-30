@@ -1,44 +1,44 @@
 {
   "card": "atlassian-cloud",
-  "updated_at": "2026-11-23T20:59:28.978Z",
+  "updated_at": "2026-11-30T22:04:28.768Z",
   "urls": {
     "https://support.atlassian.com/user-management/docs/create-oauth-2-0-credential-for-service-accounts/": {
       "hash": "6b4d0abecd2b237eed237607225bbbeec186c0175daa4d70001f9dd6315b1f1c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:13.471Z",
+      "checked_at": "2026-11-30T21:49:11.260Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://developer.atlassian.com/cloud/admin/organization/rest/intro/": {
-      "hash": "a764f387d32f2edbd42ae3bebfbf063bf1cdba2e25a8b742b3d92b1b28220c25",
+      "hash": "15b4f77f62dbf848f985d8068e478c10a04827b3f02a5b3b8cabbc06c0326bbd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:13.692Z",
+      "checked_at": "2026-11-30T21:49:11.340Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://support.atlassian.com/organization-administration/docs/manage-an-organization-with-the-admin-apis/": {
-      "hash": "a2a3347c00e498c1652f960a4fa1fc3e125b88147e10912e22ea92cac33735b6",
+      "hash": "c4db7906030cade23f6c5c49c7406b3c473e33a060e80e2103ca10aae9052b7f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:14.471Z",
+      "checked_at": "2026-11-30T21:49:12.261Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://support.atlassian.com/atlassian-account/docs/manage-api-tokens-for-your-atlassian-account/": {
-      "hash": "6cf61c47fbb8a5d50bd8d91723b6a806ab90965aadaeab9100a5f295100a49c6",
+      "hash": "eaba6ac2001feb2a59f1fa698ca922a5a438524f7edadadcb487a3341da2dc52",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:15.472Z",
+      "checked_at": "2026-11-30T21:49:13.260Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://support.atlassian.com/cloud-automation/docs/configure-aws-iam-for-jira-automation/": {
-      "hash": "28331d3dbd301e4109aa4065c3e324a3543e664ba26440f42ecea1a1f00f7239",
+      "hash": "f9e23bf8bc8e97c03ba3758325fa7325810e06447eda07d3a41a57cf3579dd33",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:16.473Z",
+      "checked_at": "2026-11-30T21:49:14.260Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -46,39 +46,39 @@
       "hash": "9cabccf154d8554bcff4fa881e9ae119465279ffe7fa6805ec3432bc8ea0a1c8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:17.472Z",
+      "checked_at": "2026-11-30T21:49:15.260Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://support.atlassian.com/cloud-automation/docs/use-jira-automation-with-microsoft-azure/": {
-      "hash": "08cb38ef9b3ef646d95ce36e2039bd0e12be8c742adb2e74cc84dc2a9980bc3e",
+      "hash": "eb4fced3d5306d60012af97c8a3bb6e83a258e2be8d2cc2bd0f1c53e218423be",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:18.473Z",
+      "checked_at": "2026-11-30T21:49:16.261Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://support.atlassian.com/cloud-automation/docs/use-jira-automation-with-new-relic/": {
-      "hash": "741bca3001ebb0001d1f892fc6487248463c89881fb4ad2d93dd0e92733b44ae",
+      "hash": "06d902fb637df7c77bac5d7981a933c38a4024dd2b61ac48566f5415698bf0b0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:19.473Z",
+      "checked_at": "2026-11-30T21:49:17.261Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://support.atlassian.com/cloud-automation/docs/use-automation-with-workato/": {
-      "hash": "431563c8e0146495d54b73858212e9d045bc61a2ef71f464d3309bef661b0bb1",
+      "hash": "145b2b412597a083a3abbb5b780513bdb96cc1565abb465b8d5037a2a55ee237",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:20.474Z",
+      "checked_at": "2026-11-30T21:49:18.262Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://support.atlassian.com/cloud-automation/docs/use-automation-with-okta/": {
-      "hash": "8f8c919db66c69e4c72ecaa921754dcca70d95f2b104e6a97803d0cfb6a695ae",
+      "hash": "b62ca60933b3c3ee668d00e18c9c482f3d1d1bf4a9fe995a3deae2671a933736",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:21.475Z",
+      "checked_at": "2026-11-30T21:49:19.261Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -86,7 +86,7 @@
       "hash": "efaf9e3d39190d451362c74db418c419afd1ed857e55a41228e60be450e853c8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:22.475Z",
+      "checked_at": "2026-11-30T21:49:20.262Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -94,7 +94,7 @@
       "hash": "507a2882beb065dc468fb43ef84c684364184b9b377541d4d1840ff85a7fca7f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:44:23.477Z",
+      "checked_at": "2026-11-30T21:49:21.262Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -102,7 +102,7 @@
       "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-23T20:43:27.061Z",
+      "checked_at": "2026-11-30T21:48:26.200Z",
       "quotes_found": 1,
       "quotes_total": 1
     }
